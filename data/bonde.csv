@@ -1,238 +1,303 @@
 scan,ticker,name,sector,price,chg_pct,chg_usd,gap_pct,vol,vol_mult,close_pos,entry,stop,risk_pct,stop_basis,earnings,why
-ep,XENE,Xenon Pharmaceuticals Inc,Healthcare,52.86,24.9,10.53,26.3,10326787,7.5,40,55.45,51.16,7.7,EP-day low,,"gap +26.3%, 7.5× avg volume, from a 28% 3-mo base, neglected (down over prior 3 mo)"
-ep,ALKS,Alkermes plc,Healthcare,67.91,27.2,14.52,14.3,11709999,6.5,87,69.02,60.5,12.3,EP-day low,,"gap +14.3%, 6.5× avg volume"
-ep,EXK,Endeavour Silver Corp,Basic Materials,7.79,16.3,1.09,16.1,41453820,5.7,79,7.9,7.41,6.1,EP-day low,,"gap +16.1%, 5.7× avg volume, neglected (down over prior 3 mo)"
-ep,ORKA,Oruka Therapeutics Inc,Healthcare,121.75,15.6,16.46,1.1,6150532,5.2,89,123.8,105.0,15.2,EP-day low,,"up 15.6% on the day, 5.2× avg volume"
-ep,WOR,Worthington Enterprises Inc,Industrials,64.95,19.6,10.65,15.1,1258838,4.9,89,65.56,60.24,8.1,EP-day low,earnings 2026-12-15 after close,"gap +15.1%, 4.9× avg volume, from a 25% 3-mo base, neglected (down over prior 3 mo)"
-ep,ABSI,Absci Corp,Healthcare,7.87,14.8,1.01,4.2,23876570,3.9,78,8.33,6.28,24.5,EP-day low,,"up 14.8% on the day, 3.9× avg volume, neglected (down over prior 3 mo)"
-ep,JBL,Jabil Inc,Technology,287.42,21.0,49.86,20.8,4655419,3.8,77,293.51,266.72,9.1,EP-day low,earnings 2026-12-16 pre-market,"gap +20.8%, 3.8× avg volume, neglected (down over prior 3 mo)"
-ep,FBYD,Falcon's Beyond Global Inc,Industrials,5.88,43.1,1.77,1.5,717059,3.7,96,5.97,4.06,31.9,EP-day low,,"up 43.1% on the day, 3.7× avg volume, neglected (down over prior 3 mo)"
-epe,JBL,Jabil Inc,Technology,287.42,21.0,49.86,20.8,4655419,3.8,77,293.51,266.72,9.1,EP-day low,earnings 2026-12-16 pre-market,"gap +20.8%, 3.8× avg volume, neglected (down over prior 3 mo), earnings 2026-12-16 pre-market, closed at 77% of range"
-epe,WOR,Worthington Enterprises Inc,Industrials,64.95,19.6,10.65,15.1,1258838,4.9,89,65.56,60.24,8.1,EP-day low,earnings 2026-12-15 after close,"gap +15.1%, 4.9× avg volume, from a 25% 3-mo base, neglected (down over prior 3 mo), earnings 2026-12-15 after close, closed at 89% of range"
-mb,FBYD,Falcon's Beyond Global Inc,Industrials,5.88,43.1,1.77,1.5,717059,3.7,96,5.97,4.06,31.9,day low,,+43.1% on vol > yesterday after NR7 yesterday
-mb,JBL,Jabil Inc,Technology,287.42,21.0,49.86,20.8,4655419,3.8,77,293.51,266.72,9.1,day low,earnings 2026-12-16 pre-market,+21.0% on vol > yesterday after quiet 3 days & ranges contracting
-mb,WOR,Worthington Enterprises Inc,Industrials,64.95,19.6,10.65,15.1,1258838,4.9,89,65.56,60.24,8.1,day low,earnings 2026-12-15 after close,+19.6% on vol > yesterday after quiet 3 days
-mb,ICHR,Ichor Holdings Ltd,Technology,29.51,18.5,4.61,9.9,1643324,1.4,89,29.84,27.02,9.4,day low,,+18.5% on vol > yesterday after ranges contracting
-mb,TXG,10x Genomics Inc,Healthcare,71.67,17.5,10.66,2.6,3138622,1.0,97,72.03,61.5,14.6,day low,,+17.5% on vol > yesterday after ranges contracting
-mb,CBRS,Cerebras Systems Inc,Technology,127.61,17.1,18.64,8.5,16279046,1.4,87,129.01,117.92,8.6,day low,,+17.1% on vol > yesterday after ranges contracting
-mb,EXK,Endeavour Silver Corp,Basic Materials,7.79,16.3,1.09,16.1,41453820,5.7,79,7.9,7.41,6.1,day low,,+16.3% on vol > yesterday after ranges contracting
-mb,AESI,Atlas Energy Solutions Inc,Energy,5.52,16.0,0.76,3.4,7325243,1.5,98,5.54,4.89,11.6,day low,,+16.0% on vol > yesterday after NR7 yesterday
-mb,CRWV,CoreWeave Inc,Technology,47.16,14.4,5.92,5.9,68753984,1.1,93,47.48,42.96,9.5,day low,,+14.4% on vol > yesterday after ranges contracting
-mb,CLS,Celestica Inc,Technology,230.11,13.1,26.69,7.9,3480828,1.1,97,230.53,215.5,6.5,day low,,+13.1% on vol > yesterday after quiet 3 days & NR7 yesterday & ranges contracting
-mb,TPB,Turning Point Brands Inc,Consumer Defensive,56.71,12.3,6.21,6.0,761415,1.7,66,58.35,53.6,8.1,day low,,+12.3% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,AEHR,Aehr Test Systems,Technology,48.63,12.2,5.27,8.0,1547097,0.6,89,49.0,45.67,6.8,day low,,+12.2% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,MXL,MaxLinear Inc,Technology,48.25,12.0,5.18,8.0,1538214,0.5,89,48.67,45.06,7.4,day low,,+12.0% on vol > yesterday after ranges contracting
-mb,UCTT,Ultra Clean Hldgs Inc,Technology,38.02,12.0,4.07,6.9,1249850,0.9,90,38.34,35.4,7.6,day low,,+12.0% on vol > yesterday after ranges contracting
-mb,TTMI,TTM Technologies Inc,Technology,66.17,12.0,7.07,7.0,3072948,0.7,92,66.56,61.66,7.3,day low,,+12.0% on vol > yesterday after ranges contracting
-mb,SNDK,Sandisk Corp,Technology,92.01,11.9,9.76,5.7,103886203,1.0,90,92.58,86.9,6.1,day low,,+11.9% on vol > yesterday after ranges contracting
-mb,P,Everpure Inc,Technology,121.16,11.9,12.87,5.1,3012046,0.9,88,122.18,113.47,7.1,day low,,+11.9% on vol > yesterday after ranges contracting
-mb,AMBQ,Ambiq Micro Inc,Technology,45.21,11.9,4.79,5.8,318430,0.7,96,45.36,41.79,7.9,day low,,+11.9% on vol > yesterday after ranges contracting
-mb,OCC,Optical Cable Corp,Technology,8.05,11.8,0.85,4.0,168535,1.5,87,8.16,7.4,9.1,day low,,+11.8% on vol > yesterday after ranges contracting
-mb,AXTI,AXT Inc,Technology,35.26,11.3,3.58,6.0,7958036,0.8,89,35.52,33.14,6.7,day low,,+11.3% on vol > yesterday after ranges contracting
-mb,AGMB,AgomAb Therapeutics NV ADR,Healthcare,5.74,11.2,0.58,1.2,109434,0.5,68,6.0,5.2,13.2,day low,,+11.2% on vol > yesterday after ranges contracting
-mb,STX,Seagate Technology Holdings Plc,Technology,567.56,11.1,56.87,7.5,4160687,0.8,93,569.76,537.72,5.6,day low,,+11.1% on vol > yesterday after ranges contracting
-mb,ALAB,Astera Labs Inc,Technology,207.41,10.4,19.61,8.5,4739206,1.0,81,211.16,191.91,9.1,day low,,+10.4% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,CERT,Certara Inc,Healthcare,10.89,9.9,0.98,2.1,2816906,1.1,98,10.92,10.06,7.8,day low,,+9.9% on vol > yesterday after quiet 3 days & NR7 yesterday & ranges contracting
-mb,CRDO,Credo Technology Group Holding Ltd,Technology,92.63,9.9,8.32,6.6,8458345,1.0,84,93.57,87.75,6.2,day low,,+9.9% on vol > yesterday after ranges contracting
-mb,NTRA,Natera Inc,Healthcare,326.09,9.6,28.65,1.0,2246227,1.2,98,326.54,299.31,8.3,day low,,+9.6% on vol > yesterday after ranges contracting
-mb,SIMO,Silicon Motion Technology Corp ADR,Technology,156.44,9.6,13.75,5.8,578729,0.6,86,157.77,148.08,6.1,day low,,+9.6% on vol > yesterday after ranges contracting
-mb,GLSI,Greenwich LifeSciences Inc,Healthcare,18.05,9.5,1.56,-0.3,615292,2.9,95,18.19,15.76,13.3,day low,,+9.5% on vol > yesterday after ranges contracting
-mb,AMD,Advanced Micro Devices Inc,Technology,454.45,9.3,38.66,7.0,29727769,0.9,80,460.45,429.73,6.7,day low,,+9.3% on vol > yesterday after ranges contracting
-mb,SMCI,Super Micro Computer Inc,Technology,23.04,9.2,1.95,3.1,32781008,0.8,91,23.18,21.73,6.2,day low,,+9.2% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,WULF,TeraWulf Inc,Financial,10.06,9.2,0.85,4.3,56047196,1.1,93,10.16,8.84,12.9,day low,,+9.2% on vol > yesterday after NR7 yesterday
-mb,ARM,Arm Holdings Plc ADR,Technology,170.79,9.2,14.35,7.9,7467976,1.3,77,173.32,162.48,6.3,day low,,+9.2% on vol > yesterday after ranges contracting
-mb,NBIS,Nebius Group NV,Technology,93.4,9.2,7.83,4.8,25695562,0.9,91,94.25,84.87,9.9,day low,,+9.2% on vol > yesterday after ranges contracting
-mb,LGN,Legence Corp,Industrials,37.77,8.8,3.07,5.6,1380780,0.9,91,38.05,35.07,7.8,day low,,+8.8% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,EVMN,Evommune Inc,Healthcare,8.98,8.6,0.71,1.1,568744,0.8,74,9.26,8.2,11.4,day low,,+8.6% on vol > yesterday after NR7 yesterday
-mb,GEV,GE Vernova Inc,Industrials,767.07,8.6,60.91,4.4,3930843,1.1,92,769.63,737.0,4.2,day low,,+8.6% on vol > yesterday after ranges contracting
-mb,PUMP,ProPetro Holding Corp,Energy,6.03,8.5,0.47,2.5,5998047,1.2,91,6.08,5.7,6.1,day low,,+8.5% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,LPTH,Lightpath Technologies Inc,Technology,6.25,8.5,0.49,8.5,2295398,0.8,82,6.36,5.8,8.7,day low,,+8.5% on vol > yesterday after ranges contracting
-mb,POWL,Powell Industries Inc,Industrials,158.31,8.4,12.25,4.2,770667,1.0,83,160.17,149.4,6.7,day low,,+8.4% on vol > yesterday after quiet 3 days & ranges contracting
-mb,CECO,Ceco Environmental Corp,Industrials,57.43,8.2,4.37,1.5,734440,0.7,81,58.28,53.87,7.6,day low,,+8.2% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,DELL,Dell Technologies Inc,Technology,322.7,8.2,24.4,4.5,6951941,0.8,86,324.83,309.24,4.8,day low,,+8.2% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,VICR,Vicor Corp,Technology,137.01,8.1,10.22,6.1,446607,0.5,91,137.66,130.45,5.2,day low,,+8.1% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,AOSL,Alpha & Omega Semiconductor Ltd,Technology,24.69,8.0,1.83,5.7,393057,0.7,71,25.03,23.87,4.6,day low,,+8.0% on vol > yesterday after ranges contracting
-mb,FICO,Fair Isaac Corp,Technology,658.01,7.9,48.05,2.4,902249,1.2,87,664.0,618.33,6.9,day low,,+7.9% on vol > yesterday after quiet 3 days & ranges contracting
-mb,LBRT,Liberty Energy Inc,Energy,11.29,7.9,0.83,3.5,7167967,1.6,83,11.45,10.56,7.7,day low,,+7.9% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,LRCX,Lam Research Corp,Technology,184.87,7.9,13.6,5.7,13949120,1.1,68,187.69,178.91,4.7,day low,,+7.9% on vol > yesterday after ranges contracting
-mb,XMTR,Xometry Inc,Industrials,109.68,7.8,7.95,0.5,878549,1.1,95,110.23,99.1,10.1,day low,,+7.8% on vol > yesterday after ranges contracting
-mb,BE,Bloom Energy Corp,Industrials,192.02,7.8,13.86,5.3,12191399,0.7,84,193.85,182.3,6.0,day low,,+7.8% on vol > yesterday after quiet 3 days & NR7 yesterday & ranges contracting
-mb,COHU,Cohu Inc,Technology,41.24,7.8,3.0,7.0,806152,0.7,84,41.6,39.46,5.1,day low,,+7.8% on vol > yesterday after quiet 3 days & ranges contracting
-mb,BLLN,Billiontoone Inc,Healthcare,97.12,7.7,6.97,0.5,804706,1.1,92,97.85,88.34,9.7,day low,,+7.7% on vol > yesterday after ranges contracting
-mb,VRT,Vertiv Holdings Co,Industrials,181.13,7.7,12.91,4.3,6819167,1.0,88,181.97,174.78,3.9,day low,,+7.7% on vol > yesterday after quiet 3 days & ranges contracting
-mb,QCOM,Qualcomm Inc,Technology,157.21,7.7,11.23,3.2,14551161,1.2,84,158.64,149.6,5.7,day low,,+7.7% on vol > yesterday after ranges contracting
-mb,TH,Target Hospitality Corp,Industrials,12.28,7.7,0.88,2.3,1453592,0.7,93,12.36,11.34,8.2,day low,,+7.7% on vol > yesterday after ranges contracting
-mb,EE,Excelerate Energy Inc,Energy,39.89,7.6,2.82,5.2,411943,1.2,76,40.32,38.53,4.4,day low,,+7.6% on vol > yesterday after ranges contracting
-mb,POWI,Power Integrations Inc,Technology,43.18,7.6,3.06,3.9,732398,0.9,85,43.58,40.9,6.1,day low,,+7.6% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,VSH,Vishay Intertechnology Inc,Technology,24.38,7.6,1.73,4.6,3038006,0.9,86,24.57,23.24,5.4,day low,,+7.6% on vol > yesterday after ranges contracting
-mb,MASS,908 Devices Inc,Healthcare,9.8,7.6,0.69,0.7,207964,0.6,92,9.86,9.17,7.0,day low,,+7.6% on vol > yesterday after quiet 3 days & ranges contracting
-mb,ADPT,Adaptive Biotechnologies Corp,Healthcare,32.33,7.5,2.26,1.2,1865334,0.9,91,32.57,29.95,8.0,day low,,+7.5% on vol > yesterday after quiet 3 days & ranges contracting
-mb,AVLN,Avalyn Pharma Inc,Healthcare,36.31,7.4,2.5,0.0,875173,1.9,65,37.97,33.19,12.6,day low,,+7.4% on vol > yesterday after NR7 yesterday
-mb,PENG,Penguin Solutions Inc,Technology,37.95,7.4,2.63,6.3,2073443,0.6,86,38.25,36.11,5.6,day low,,+7.4% on vol > yesterday after NR7 yesterday
-mb,SEI,Solaris Energy Infrastructure Inc,Energy,64.44,7.4,4.46,4.7,2872339,1.0,73,65.69,61.09,7.0,day low,,+7.4% on vol > yesterday after ranges contracting
-mb,MRAM,Everspin Technologies Inc,Technology,11.59,7.3,0.79,4.5,380300,0.6,85,11.72,10.93,6.7,day low,,+7.3% on vol > yesterday after ranges contracting
-mb,Q,Qnity Electronics Inc,Technology,110.11,7.2,7.4,3.2,1800361,0.9,88,110.67,106.02,4.2,day low,,+7.2% on vol > yesterday after ranges contracting
-mb,EXTR,Extreme Networks Inc,Technology,29.97,7.2,2.01,2.3,1821462,1.1,80,30.41,28.31,6.9,day low,,+7.2% on vol > yesterday after quiet 3 days
-mb,VPG,Vishay Precision Group Inc,Technology,49.78,7.1,3.29,4.5,252610,0.8,61,51.01,47.91,6.1,day low,,+7.1% on vol > yesterday after quiet 3 days & ranges contracting
-mb,SNX,TD Synnex Corp,Technology,232.69,7.1,15.39,3.2,1017473,1.5,87,234.43,221.26,5.6,day low,,+7.1% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,LASR,nLIGHT Inc,Technology,41.5,7.1,2.74,3.3,665568,0.7,91,41.81,38.32,8.3,day low,,+7.1% on vol > yesterday after NR7 yesterday
-mb,AGX,Argan Inc,Industrials,327.36,7.0,21.33,2.4,273199,0.9,95,328.34,308.37,6.1,day low,,+7.0% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,AMKR,AMKOR Technology Inc,Technology,30.98,7.0,2.02,6.3,3690878,0.8,81,31.23,29.95,4.1,day low,,+7.0% on vol > yesterday after ranges contracting
-mb,FTRE,Fortrea Holdings Inc,Healthcare,21.47,7.0,1.4,0.3,1562714,0.9,86,21.74,19.86,8.6,day low,,+7.0% on vol > yesterday after ranges contracting
-mb,ADTN,ADTRAN Holdings Inc,Technology,6.05,6.9,0.39,3.9,3207433,1.3,91,6.11,5.57,8.8,day low,,+6.9% on vol > yesterday after quiet 3 days & NR7 yesterday
-mb,NOVT,Novanta Inc,Technology,129.35,6.8,8.25,2.6,574850,1.1,92,129.94,122.66,5.6,day low,,+6.8% on vol > yesterday after quiet 3 days & ranges contracting
-mb,PTEN,Patterson-UTI Energy Inc,Energy,9.58,6.7,0.6,1.2,10808754,1.5,82,9.7,9.09,6.1,day low,,+6.7% on vol > yesterday after NR7 yesterday
-mb,RMIX,Suncrete Inc,Basic Materials,6.03,6.5,0.37,1.2,838141,1.0,95,6.07,5.47,9.7,day low,,+6.5% on vol > yesterday after ranges contracting
-mb,GNRC,Generac Holdings Inc,Industrials,218.45,6.5,13.38,3.1,928848,0.8,90,219.53,208.88,4.8,day low,,+6.5% on vol > yesterday after quiet 3 days & ranges contracting
-mb,FCEL,Fuelcell Energy Inc,Industrials,8.02,6.5,0.49,5.2,5778584,0.9,81,8.16,7.48,8.2,day low,,+6.5% on vol > yesterday after NR7 yesterday
-mb,GLW,Corning Inc,Technology,105.59,6.5,6.43,3.9,9420536,1.0,84,106.4,101.23,4.8,day low,,+6.5% on vol > yesterday after quiet 3 days & NR7 yesterday & ranges contracting
-mb,ONTO,Onto Innovation Inc,Technology,175.66,6.4,10.51,6.1,1015155,1.0,75,177.81,169.24,4.8,day low,,+6.4% on vol > yesterday after ranges contracting
-mb,RVTY,Revvity Inc,Healthcare,156.16,6.3,9.22,0.6,1407169,1.0,85,157.77,147.0,6.8,day low,,+6.3% on vol > yesterday after quiet 3 days & ranges contracting
-mb,WGS,GeneDx Holdings Corp,Healthcare,52.64,6.3,3.11,0.7,800957,0.8,95,52.84,49.2,6.9,day low,,+6.3% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,TEM,Tempus AI Inc,Healthcare,58.37,6.3,3.46,1.4,3703647,0.6,87,58.93,54.58,7.4,day low,,+6.3% on vol > yesterday after quiet 3 days & ranges contracting
-mb,APLD,Applied Digital Corp,Technology,11.0,6.1,0.63,4.4,26292650,0.9,91,11.09,10.12,8.7,day low,,+6.1% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,OFRM,Once Upon a Farm PBC,Consumer Defensive,13.12,6.1,0.76,-0.9,1421120,1.7,79,13.38,12.18,8.9,day low,,+6.1% on vol > yesterday after ranges contracting
-mb,ECG,Everus Construction Group,Industrials,86.06,6.1,4.98,3.3,622410,0.8,99,86.11,81.82,5.0,day low,,+6.1% on vol > yesterday after quiet 3 days & ranges contracting
-mb,DIOD,Diodes Inc,Technology,80.36,6.0,4.53,5.8,499692,0.9,89,80.83,76.82,4.9,day low,,+6.0% on vol > yesterday after ranges contracting
-mb,SONO,Sonos Inc,Technology,19.14,5.9,1.07,-0.4,2553369,1.6,84,19.38,17.95,7.3,day low,,+5.9% on vol > yesterday after quiet 3 days & ranges contracting
-mb,CRTO,Criteo S.A,Communication Services,26.52,5.9,1.48,5.6,23659942,28.7,71,26.61,26.32,1.1,day low,,+5.9% on vol > yesterday after NR7 yesterday
-mb,SEDG,Solaredge Technologies Inc,Technology,19.28,5.9,1.07,1.7,1691448,0.6,93,19.37,18.13,6.4,day low,,+5.9% on vol > yesterday after quiet 3 days & ranges contracting
-mb,AMSC,American Superconductor Corp,Industrials,24.81,5.9,1.38,4.0,685472,0.8,93,24.92,23.43,5.9,day low,,+5.9% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,WYFI,Whitefiber Inc,Technology,9.67,5.8,0.53,4.3,1078258,0.6,64,10.07,8.98,10.7,day low,,+5.8% on vol > yesterday after ranges contracting
-mb,KE,Kimball Electronics Inc,Industrials,18.41,5.7,0.99,2.7,321064,1.4,90,18.53,17.46,5.7,day low,,+5.7% on vol > yesterday after quiet 3 days & ranges contracting
-mb,EDHL,Everbright Digital Holding Ltd,Communication Services,8.7,5.7,0.47,-0.4,1532551,1.7,93,8.75,8.2,6.2,day low,,+5.7% on vol > yesterday after quiet 3 days & NR7 yesterday & ranges contracting
-mb,NVT,nVent Electric plc,Industrials,115.46,5.6,6.15,4.0,2558050,0.9,67,116.98,112.42,3.9,day low,,+5.6% on vol > yesterday after quiet 3 days & ranges contracting
-mb,FPS,Forgent Power Solutions Inc,Industrials,22.1,5.6,1.18,4.2,5788242,0.6,92,22.19,21.24,4.2,day low,,+5.6% on vol > yesterday after quiet 3 days & ranges contracting
-mb,EQPT,Equipmentshare.Com Inc,Industrials,16.54,5.6,0.88,1.7,3005231,0.8,87,16.68,15.7,5.8,day low,,+5.6% on vol > yesterday after quiet 3 days & ranges contracting
-mb,NSIT,Insight Enterprises Inc,Technology,163.43,5.6,8.68,1.2,510888,1.0,93,164.06,154.72,5.7,day low,,+5.6% on vol > yesterday after ranges contracting
-mb,OSCR,Oscar Health Inc,Healthcare,24.06,5.6,1.28,-0.2,4930364,1.0,96,24.15,22.32,7.5,day low,,+5.6% on vol > yesterday after ranges contracting
-mb,AMPX,Amprius Technologies Inc,Industrials,7.3,5.5,0.38,2.0,4559971,0.8,80,7.38,7.0,5.1,day low,,+5.5% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,TRVI,Trevi Therapeutics Inc,Healthcare,15.32,5.4,0.79,0.2,2281777,1.1,85,15.52,14.22,8.3,day low,,+5.4% on vol > yesterday after quiet 3 days & ranges contracting
-mb,TMO,Thermo Fisher Scientific Inc,Healthcare,698.45,5.4,35.78,0.1,2357912,1.1,95,700.99,651.91,7.0,day low,,+5.4% on vol > yesterday after quiet 3 days
-mb,BHE,Benchmark Electronics Inc,Technology,59.33,5.3,3.0,4.1,333191,0.9,97,59.4,57.35,3.4,day low,,+5.3% on vol > yesterday after quiet 3 days & ranges contracting
-mb,TDOC,Teladoc Health Inc,Healthcare,8.19,5.3,0.41,-0.4,3890404,0.9,94,8.24,7.66,6.8,day low,,+5.3% on vol > yesterday after NR7 yesterday
-mb,DOCN,DigitalOcean Holdings Inc,Technology,78.06,5.3,3.93,4.8,2655074,0.9,67,79.71,74.66,6.3,day low,,+5.3% on vol > yesterday after quiet 3 days & ranges contracting
-mb,TECX,Tectonic Therapeutic Inc,Healthcare,22.05,5.2,1.08,-0.6,191684,1.0,72,22.59,20.66,8.5,day low,,+5.2% on vol > yesterday after NR7 yesterday
-mb,AEIS,Advanced Energy Industries Inc,Industrials,219.28,5.2,10.74,6.2,525799,0.8,69,223.01,210.95,5.4,day low,,+5.2% on vol > yesterday after quiet 3 days & ranges contracting
-mb,AMAT,Applied Materials Inc,Technology,304.9,5.1,14.77,5.5,8096955,1.0,59,309.74,297.82,3.8,day low,,+5.1% on vol > yesterday after ranges contracting
-mb,GHRS,GH Research PLC,Healthcare,19.12,5.1,0.92,0.2,460330,1.4,69,19.55,18.17,7.0,day low,,+5.1% on vol > yesterday after quiet 3 days & NR7 yesterday & ranges contracting
-mb,TSM,Taiwan Semiconductor Manufacturing ADR,Technology,333.4,5.0,15.99,3.4,13391604,0.9,74,335.95,326.09,2.9,day low,,+5.0% on vol > yesterday after quiet 3 days & NR7 yesterday & ranges contracting
-mb,ADI,Analog Devices Inc,Technology,339.24,5.0,16.05,4.7,5472764,1.1,75,342.07,330.65,3.3,day low,,+5.0% on vol > yesterday after ranges contracting
-mb,AVT,Avnet Inc,Technology,75.48,5.0,3.59,3.1,1264371,0.9,83,75.99,73.1,3.8,day low,,+5.0% on vol > yesterday after ranges contracting
-mb,KPLT,Katapult Holdings Inc,Technology,9.67,5.0,0.46,1.5,126615,0.4,81,9.84,9.0,8.4,day low,,+5.0% on vol > yesterday after ranges contracting
-mb,MFP,Midera Food Processing Inc,Industrials,45.83,4.9,2.12,2.3,782859,1.5,80,46.41,43.6,6.1,day low,,+4.9% on vol > yesterday after NR7 yesterday
-mb,OPRX,OptimizeRx Corp,Healthcare,7.64,4.9,0.36,-0.3,264409,1.1,89,7.72,7.06,8.4,day low,,+4.9% on vol > yesterday after ranges contracting
-mb,W,Wayfair Inc,Consumer Cyclical,93.26,4.9,4.32,-0.7,2560036,1.2,83,94.27,88.29,6.3,day low,,+4.9% on vol > yesterday after quiet 3 days & ranges contracting
-mb,EROC,ERock Inc,Industrials,7.45,4.9,0.35,4.1,3890997,1.1,76,7.61,6.98,8.2,day low,,+4.9% on vol > yesterday after ranges contracting
-mb,AGPU,Axe Compute Inc,Technology,5.05,4.8,0.23,2.7,206647,0.8,95,5.08,4.65,8.4,day low,,+4.8% on vol > yesterday after ranges contracting
-mb,CEVA,Ceva Inc,Technology,25.78,4.8,1.17,5.8,297668,0.6,73,26.06,25.05,3.9,day low,,+4.8% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,MWH,SOLV Energy Inc,Utilities,27.65,4.7,1.24,1.9,1572484,0.7,83,27.91,26.44,5.2,day low,,+4.7% on vol > yesterday after quiet 3 days & ranges contracting
-mb,AVPT,AvePoint Inc,Technology,18.63,4.7,0.84,0.5,2900265,1.0,80,18.84,17.82,5.4,day low,,+4.7% on vol > yesterday after quiet 3 days & NR7 yesterday
-mb,NTAP,Netapp Inc,Technology,177.62,4.7,7.93,3.3,1644908,0.8,72,179.51,172.7,3.8,day low,,+4.7% on vol > yesterday after ranges contracting
-mb,APH,Amphenol Corp,Technology,73.61,4.6,3.22,2.5,23148967,1.6,93,73.85,70.61,4.4,day low,,+4.6% on vol > yesterday after ranges contracting
-mb,GFS,GlobalFoundries Inc,Technology,37.59,4.6,1.64,3.7,5082090,1.0,84,37.88,36.17,4.5,day low,,+4.6% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,AVNW,Aviat Networks Inc,Technology,17.91,4.6,0.78,2.0,120982,0.7,84,18.08,17.1,5.4,day low,,+4.6% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,NXPI,NXP Semiconductors NV,Technology,252.66,4.6,11.0,4.1,4099695,0.8,64,255.75,247.11,3.4,day low,,+4.6% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,LFUS,Littelfuse Inc,Technology,376.45,4.6,16.68,3.8,186251,0.7,91,377.83,361.9,4.2,day low,,+4.6% on vol > yesterday after quiet 3 days & NR7 yesterday & ranges contracting
-mb,A,Agilent Technologies Inc,Healthcare,183.41,4.5,7.83,0.7,2002840,1.0,94,183.87,175.72,4.4,day low,,+4.5% on vol > yesterday after quiet 3 days
-mb,ENPH,Enphase Energy Inc,Technology,20.57,4.5,0.88,1.1,3241124,0.5,94,20.65,19.52,5.4,day low,,+4.5% on vol > yesterday after ranges contracting
-mb,INTC,Intel Corp,Technology,53.65,4.5,2.33,5.3,102827268,0.8,71,54.52,51.58,5.4,day low,,+4.5% on vol > yesterday after ranges contracting
-mb,CLMT,Calumet Inc,Basic Materials,26.78,4.5,1.16,0.2,1707570,1.1,97,26.83,25.23,5.9,day low,,+4.5% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,ASML,ASML Holding NV,Technology,1329.46,4.5,57.47,4.1,1531518,0.9,67,1341.56,1305.28,2.7,day low,,+4.5% on vol > yesterday after NR7 yesterday
-mb,MCHP,Microchip Technology Inc,Technology,59.3,4.5,2.54,4.7,14606117,1.0,71,59.92,57.84,3.5,day low,,+4.5% on vol > yesterday after ranges contracting
-mb,RELL,Richardson Electronics Ltd,Technology,16.38,4.5,0.71,2.6,421258,1.6,79,16.61,15.56,6.3,day low,,+4.5% on vol > yesterday after ranges contracting
-mb,EMR,Emerson Electric Co,Industrials,156.92,4.4,6.59,1.0,5601299,1.9,78,158.47,151.31,4.5,day low,,+4.4% on vol > yesterday after ranges contracting
-mb,FIX,Comfort Systems USA Inc,Industrials,1152.99,4.4,48.83,3.2,546210,0.9,90,1157.82,1108.12,4.3,day low,,+4.4% on vol > yesterday after quiet 3 days & ranges contracting
-mb,WAT,Waters Corp,Healthcare,480.32,4.3,19.72,1.0,883279,0.9,98,480.8,461.82,3.9,day low,,+4.3% on vol > yesterday after quiet 3 days
-mb,GDS,GDS Holdings Limited ADR,Technology,13.03,4.3,0.54,2.6,2316344,0.7,51,13.27,12.8,3.5,day low,,+4.3% on vol > yesterday after quiet 3 days & NR7 yesterday & ranges contracting
-mb,RGEN,Repligen Corp,Healthcare,176.22,4.3,7.23,0.2,593818,0.5,93,176.8,168.71,4.6,day low,,+4.3% on vol > yesterday after quiet 3 days
-mb,KGS,Kodiak Gas Services Inc,Energy,42.89,4.2,1.71,2.4,1287999,0.7,71,43.57,41.26,5.3,day low,,+4.2% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,DLO,DLocal Limited,Technology,12.61,4.2,0.51,1.3,2078424,0.8,91,12.66,12.18,3.8,day low,,+4.2% on vol > yesterday after ranges contracting
-mb,NEO,Neogenomics Inc,Healthcare,17.98,4.2,0.72,0.9,1499122,0.8,75,18.23,17.25,5.3,day low,,+4.2% on vol > yesterday after quiet 3 days
-mb,PWR,Quanta Services Inc,Industrials,606.01,4.2,24.7,2.1,1741919,1.2,96,607.16,579.76,4.5,day low,,+4.2% on vol > yesterday after quiet 3 days & ranges contracting
-mb,TITN,Titan Machinery Inc,Industrials,19.27,4.2,0.77,0.6,252296,1.5,69,19.73,18.28,7.3,day low,,+4.2% on vol > yesterday after ranges contracting
-mb,NTCT,Netscout Systems Inc,Technology,36.45,4.1,1.44,1.4,718838,1.3,59,37.26,35.28,5.3,day low,,+4.1% on vol > yesterday after quiet 3 days & ranges contracting
-mb,CAI,Caris Life Sciences Inc,Healthcare,16.45,4.1,0.65,1.3,3538183,0.9,75,16.68,15.8,5.2,day low,,+4.1% on vol > yesterday after ranges contracting
-mb,HUT,Hut 8 Corp,Financial,57.2,4.1,2.24,3.8,3109177,0.5,85,58.12,51.85,10.8,day low,,+4.1% on vol > yesterday after NR7 yesterday
-mb,SOPH,SOPHiA Genetics SA,Healthcare,6.64,4.1,0.26,0.5,557225,0.9,72,6.79,6.28,7.4,day low,,+4.1% on vol > yesterday after NR7 yesterday & ranges contracting
-mb,ASC,Ardmore Shipping Corp,Industrials,17.26,4.0,0.67,0.8,606531,0.8,98,17.28,16.65,3.6,day low,,+4.0% on vol > yesterday after NR7 yesterday
-mb,HPE,Hewlett Packard Enterprise Co,Technology,44.36,4.0,1.72,3.4,21199882,1.1,85,44.65,42.81,4.1,day low,,+4.0% on vol > yesterday after ranges contracting
-mb,TDC,Teradata Corp,Technology,31.91,4.0,1.24,-0.4,1662346,0.9,84,32.2,30.41,5.5,day low,,+4.0% on vol > yesterday after NR7 yesterday & ranges contracting
-vb,CRTO,Criteo S.A,Communication Services,26.52,5.9,1.48,5.6,23659942,28.7,71,26.61,26.32,1.1,day low,,"28.7× avg volume, highest volume in a year, closed at 71% of range"
-vb,IMMR,Immersion Corp,Technology,8.05,4.3,0.33,1.2,5920283,12.5,95,8.08,7.63,5.5,day low,,"12.5× avg volume, highest volume in a year, closed at 95% of range"
-vb,ADAC,American Drive Acquisition Co,Financial,10.25,0.5,0.05,0.0,851828,10.7,71,10.28,10.2,0.7,day low,,"10.7× avg volume, closed at 71% of range"
-vb,NHP,National Healthcare Properties Inc,Real Estate,16.46,0.7,0.11,-3.9,9870395,7.0,89,16.58,15.61,5.8,day low,,"7.0× avg volume, closed at 89% of range"
-vb,ALKS,Alkermes plc,Healthcare,67.91,27.2,14.52,14.3,11709999,6.5,87,69.02,60.5,12.3,day low,,"6.5× avg volume, closed at 87% of range"
-vb,EXK,Endeavour Silver Corp,Basic Materials,7.79,16.3,1.09,16.1,41453820,5.7,79,7.9,7.41,6.1,day low,,"5.7× avg volume, highest volume in a year, closed at 79% of range"
-vb,ORKA,Oruka Therapeutics Inc,Healthcare,121.75,15.6,16.46,1.1,6150532,5.2,89,123.8,105.0,15.2,day low,,"5.2× avg volume, closed at 89% of range"
-vb,TCBK,Trico Bancshares,Financial,44.1,0.3,0.11,-0.6,1355324,5.1,75,44.3,43.53,1.7,day low,,"5.1× avg volume, closed at 75% of range"
-vb,WOR,Worthington Enterprises Inc,Industrials,64.95,19.6,10.65,15.1,1258838,4.9,89,65.56,60.24,8.1,day low,earnings 2026-12-15 after close,"4.9× avg volume, closed at 89% of range"
-vb,PXED,Phoenix Education Partners Inc,Consumer Defensive,20.21,2.0,0.4,-0.8,586200,4.1,73,20.49,19.48,4.9,day low,,"4.1× avg volume, closed at 73% of range"
-vb,ABSI,Absci Corp,Healthcare,7.87,14.8,1.01,4.2,23876570,3.9,78,8.33,6.28,24.5,day low,,"3.9× avg volume, closed at 78% of range"
-vb,JBL,Jabil Inc,Technology,287.42,21.0,49.86,20.8,4655419,3.8,77,293.51,266.72,9.1,day low,earnings 2026-12-16 pre-market,"3.8× avg volume, closed at 77% of range"
-vb,FBYD,Falcon's Beyond Global Inc,Industrials,5.88,43.1,1.77,1.5,717059,3.7,96,5.97,4.06,31.9,day low,,"3.7× avg volume, closed at 96% of range"
-vb,IACQ,Irenic Acquisition Corp,Financial,10.27,0.5,0.05,0.0,954333,3.3,81,10.3,10.21,0.8,day low,,"3.3× avg volume, closed at 81% of range"
-vb,IQMX,IQM Quantum Computers Oyj ADR,Technology,12.84,4.4,0.54,2.4,1441515,3.2,84,13.01,12.02,7.5,day low,,"3.2× avg volume, closed at 84% of range"
-vb,ALRS,Alerus Financial Corp,Financial,28.81,1.2,0.34,0.7,380642,3.1,82,28.99,28.08,3.1,day low,,"3.1× avg volume, closed at 82% of range"
-vb,JCAP,Jefferson Capital Inc,Financial,18.75,0.6,0.12,-0.4,867575,3.1,92,18.79,18.32,2.5,day low,,"3.1× avg volume, closed at 92% of range"
-vb,PLAY,Dave & Buster's Entertainment Inc,Consumer Cyclical,6.5,7.4,0.45,-2.6,5860063,3.1,83,6.68,5.66,15.1,day low,,"3.1× avg volume, closed at 83% of range"
-ant,LIND,Lindblad Expeditions Holdings Inc,Consumer Cyclical,40.36,0.1,0.03,0.0,3074877,1.8,55,40.45,40.32,0.3,3-day low,,"NR4, inside day, 3-day range 0.3%, 3 closes > 20D MA, -1.0% from 52w high"
-ant,ARGX,Argen X SE ADR,Healthcare,1132.99,0.5,5.94,0.9,325455,0.7,29,1147.5,1115.2,2.8,3-day low,,"NR7, 3-day range 2.9%, 3 closes > 20D MA, -6.8% from 52w high"
-ant,JAN,Janus Living Inc,Real Estate,35.07,0.3,0.09,-0.9,2996790,1.1,65,35.69,34.62,3.0,3-day low,,"NR4, 3-day range 3.1%, 3 closes > 20D MA, -1.7% from 52w high"
-ant,LIVN,LivaNova PLC,Healthcare,96.75,-0.4,-0.34,-0.6,633705,0.9,23,99.35,96.27,3.1,3-day low,,"NR4, 3-day range 3.2%, 3 closes > 20D MA, -3.6% from 52w high"
-db,MPWR,Monolithic Power System Inc,Technology,1382.66,8.0,102.33,5.4,1018618,1.1,75,1402.19,1323.62,5.6,day low,,+$102.33 on 1.1× avg volume
-db,MTD,Mettler-Toledo International Inc,Healthcare,1662.9,3.9,62.91,0.3,231849,1.3,94,1666.49,1604.65,3.7,day low,,+$62.91 on 1.3× avg volume
-db,GEV,GE Vernova Inc,Industrials,767.07,8.6,60.91,4.4,3930843,1.1,92,769.63,737.0,4.2,day low,,+$60.91 on 1.1× avg volume
-db,MU,Micron Technology Inc,Technology,801.79,7.9,58.53,6.1,42042605,1.2,72,811.12,777.7,4.1,day low,,+$58.53 on 1.2× avg volume
-db,JBL,Jabil Inc,Technology,287.42,21.0,49.86,20.8,4655419,3.8,77,293.51,266.72,9.1,day low,earnings 2026-12-16 pre-market,+$49.86 on 3.8× avg volume
-db,FICO,Fair Isaac Corp,Technology,658.01,7.9,48.05,2.4,902249,1.2,87,664.0,618.33,6.9,day low,,+$48.05 on 1.2× avg volume
-db,TMO,Thermo Fisher Scientific Inc,Healthcare,698.45,5.4,35.78,0.1,2357912,1.1,95,700.99,651.91,7.0,day low,,+$35.78 on 1.1× avg volume
-db,CIEN,CIENA Corp,Technology,279.42,13.7,33.63,5.0,3520499,1.0,96,280.51,254.71,9.2,day low,,+$33.63 on 1.0× avg volume
-db,NTRA,Natera Inc,Healthcare,326.09,9.6,28.65,1.0,2246227,1.2,98,326.54,299.31,8.3,day low,,+$28.65 on 1.2× avg volume
-db,CLS,Celestica Inc,Technology,230.11,13.1,26.69,7.9,3480828,1.1,97,230.53,215.5,6.5,day low,,+$26.69 on 1.1× avg volume
-db,FFIV,F5 Inc,Technology,436.95,6.4,26.27,2.1,2257969,2.1,65,447.56,417.01,6.8,day low,,+$26.27 on 2.1× avg volume
-db,PWR,Quanta Services Inc,Industrials,606.01,4.2,24.7,2.1,1741919,1.2,96,607.16,579.76,4.5,day low,,+$24.70 on 1.2× avg volume
-db,MELI,MercadoLibre Inc,Consumer Cyclical,1418.38,1.7,23.4,-2.4,642080,1.1,76,1437.2,1360.0,5.4,day low,,+$23.40 on 1.1× avg volume
-db,BLK,Blackrock Inc,Financial,1082.6,2.0,21.47,-0.3,1328307,2.0,89,1085.81,1056.6,2.7,day low,,+$21.47 on 2.0× avg volume
-db,TER,Teradyne Inc,Technology,237.69,9.1,19.77,6.6,3746970,1.0,80,240.39,227.22,5.5,day low,,+$19.77 on 1.0× avg volume
-db,ULTA,Ulta Beauty Inc,Consumer Cyclical,618.48,3.2,19.28,-0.6,783556,1.5,87,621.99,595.03,4.3,day low,,+$19.28 on 1.5× avg volume
-db,GS,Goldman Sachs Group Inc,Financial,792.94,2.5,19.18,0.8,2506527,1.1,84,796.76,772.31,3.1,day low,,+$19.18 on 1.1× avg volume
-db,CBRS,Cerebras Systems Inc,Technology,127.61,17.1,18.64,8.5,16279046,1.4,87,129.01,117.92,8.6,day low,,+$18.64 on 1.4× avg volume
-db,CPAY,Corpay Inc,Technology,450.02,4.0,17.29,-0.8,917950,1.8,94,451.19,430.82,4.5,day low,,+$17.29 on 1.8× avg volume
-db,ORKA,Oruka Therapeutics Inc,Healthcare,121.75,15.6,16.46,1.1,6150532,5.2,89,123.8,105.0,15.2,day low,,+$16.46 on 5.2× avg volume
-db,ENTG,Entegris Inc,Technology,151.25,12.2,16.45,6.1,3693122,1.1,85,152.99,141.47,7.5,day low,,+$16.45 on 1.1× avg volume
-db,CAT,Caterpillar Inc,Industrials,544.63,3.1,16.13,3.5,3903179,1.1,51,554.17,534.79,3.5,day low,,+$16.13 on 1.1× avg volume
-db,ADI,Analog Devices Inc,Technology,339.24,5.0,16.05,4.7,5472764,1.1,75,342.07,330.65,3.3,day low,,+$16.05 on 1.1× avg volume
-db,APP,Applovin Corp,Communication Services,448.21,3.6,15.67,4.1,6092925,1.2,54,463.01,431.11,6.9,day low,,+$15.67 on 1.2× avg volume
-db,SNX,TD Synnex Corp,Technology,232.69,7.1,15.39,3.2,1017473,1.5,87,234.43,221.26,5.6,day low,,+$15.39 on 1.5× avg volume
-db,AMAT,Applied Materials Inc,Technology,304.9,5.1,14.77,5.5,8096955,1.0,59,309.74,297.82,3.8,day low,,+$14.77 on 1.0× avg volume
-db,ALKS,Alkermes plc,Healthcare,67.91,27.2,14.52,14.3,11709999,6.5,87,69.02,60.5,12.3,day low,,+$14.52 on 6.5× avg volume
-db,ARM,Arm Holdings Plc ADR,Technology,170.79,9.2,14.35,7.9,7467976,1.3,77,173.32,162.48,6.3,day low,,+$14.35 on 1.3× avg volume
-db,TSEM,Tower Semiconductor Ltd,Technology,137.1,11.3,13.92,7.4,3188634,1.1,76,139.35,130.12,6.6,day low,,+$13.92 on 1.1× avg volume
-db,ANET,Arista Networks Inc,Technology,204.11,7.2,13.63,4.1,7974254,1.0,82,206.23,194.45,5.7,day low,,+$13.63 on 1.0× avg volume
-db,LRCX,Lam Research Corp,Technology,184.87,7.9,13.6,5.7,13949120,1.1,68,187.69,178.91,4.7,day low,,+$13.60 on 1.1× avg volume
-db,LSCC,Lattice Semiconductor Corp,Technology,170.5,8.5,13.31,4.7,6755620,2.1,74,173.05,163.3,5.6,day low,,+$13.31 on 2.1× avg volume
-db,GRAL,GRAIL Inc,Healthcare,99.33,14.2,12.33,7.7,1716844,2.1,94,99.94,89.02,10.9,day low,,+$12.33 on 2.1× avg volume
-db,IQV,IQVIA Holdings Inc,Healthcare,267.56,4.5,11.45,-0.2,1562498,1.1,94,268.41,255.0,5.0,day low,,+$11.45 on 1.1× avg volume
-db,QCOM,Qualcomm Inc,Technology,157.21,7.7,11.23,3.2,14551161,1.2,84,158.64,149.6,5.7,day low,,+$11.23 on 1.2× avg volume
-db,FDS,Factset Research Systems Inc,Financial,302.51,3.8,11.19,-1.6,953392,1.6,95,303.48,283.95,6.4,day low,,+$11.19 on 1.6× avg volume
-db,RS,Reliance Inc,Basic Materials,390.12,2.8,10.79,0.7,534827,1.7,82,392.69,378.56,3.6,day low,,+$10.79 on 1.7× avg volume
-db,AVGO,Broadcom Inc,Technology,360.68,3.1,10.73,3.7,35962074,1.3,52,368.53,352.07,4.5,day low,,+$10.73 on 1.3× avg volume
-db,WOR,Worthington Enterprises Inc,Industrials,64.95,19.6,10.65,15.1,1258838,4.9,89,65.56,60.24,8.1,day low,earnings 2026-12-15 after close,+$10.65 on 4.9× avg volume
-db,BIO,Bio-Rad Laboratories Inc,Healthcare,351.15,3.1,10.48,0.2,273252,1.2,79,353.71,341.35,3.5,day low,,+$10.48 on 1.2× avg volume
-db,SNDK,Sandisk Corp,Technology,92.01,11.9,9.76,5.7,103886203,1.0,90,92.58,86.9,6.1,day low,,+$9.76 on 1.0× avg volume
-db,CEG,Constellation Energy Corp,Utilities,252.0,4.0,9.72,1.1,4751639,1.2,84,253.45,244.18,3.7,day low,,+$9.72 on 1.2× avg volume
-db,ROK,Rockwell Automation Inc,Industrials,380.33,2.6,9.71,1.1,1102342,1.1,92,381.33,368.51,3.4,day low,,+$9.71 on 1.1× avg volume
-db,KOD,Kodiak Sciences Inc,Healthcare,132.74,7.8,9.65,-3.1,2635646,2.6,73,138.56,116.69,15.8,day low,,+$9.65 on 2.6× avg volume
-db,PLXS,Plexus Corp,Technology,193.16,5.1,9.3,4.1,299867,1.0,88,194.07,186.7,3.8,day low,,+$9.30 on 1.0× avg volume
-db,IDCC,Interdigital Inc,Technology,262.97,3.6,9.03,0.3,284381,1.2,93,263.81,252.41,4.3,day low,,+$9.03 on 1.2× avg volume
-db,ETN,Eaton Corp Plc,Industrials,315.24,2.9,8.9,1.9,3465345,1.2,96,315.64,305.5,3.2,day low,,+$8.90 on 1.2× avg volume
-db,HUM,Humana Inc,Healthcare,425.89,2.1,8.86,-1.0,1740445,1.0,72,435.75,400.0,8.2,day low,,+$8.86 on 1.0× avg volume
-db,SPGI,S&P Global Inc,Financial,448.22,2.0,8.76,-0.9,2028000,1.3,87,450.61,432.66,4.0,day low,,+$8.76 on 1.3× avg volume
-db,MCO,Moody's Corp,Financial,464.01,1.9,8.75,-0.8,1171224,1.4,78,468.06,449.42,4.0,day low,,+$8.75 on 1.4× avg volume
-db,EVR,Evercore Inc,Financial,274.35,3.3,8.73,0.2,570415,1.1,94,274.92,265.07,3.6,day low,,+$8.73 on 1.1× avg volume
-db,AMG,Affiliated Managers Group Inc,Financial,371.87,2.4,8.72,-0.1,302701,1.0,88,373.51,359.53,3.7,day low,,+$8.72 on 1.0× avg volume
-db,NSIT,Insight Enterprises Inc,Technology,163.43,5.6,8.68,1.2,510888,1.0,93,164.06,154.72,5.7,day low,,+$8.68 on 1.0× avg volume
-db,LGND,Ligand Pharmaceuticals Inc,Healthcare,283.95,3.1,8.48,-0.3,296813,1.3,69,289.24,272.05,5.9,day low,,+$8.48 on 1.3× avg volume
-db,NOVT,Novanta Inc,Technology,129.35,6.8,8.25,2.6,574850,1.1,92,129.94,122.66,5.6,day low,,+$8.25 on 1.1× avg volume
-db,GH,Guardant Health Inc,Healthcare,175.28,4.8,8.08,0.5,2778257,1.4,74,178.44,166.13,6.9,day low,,+$8.08 on 1.4× avg volume
+ep,OCC,Optical Cable Corp,Technology,12.86,59.8,4.81,34.7,8654255,74.0,60,14.25,10.8,24.1,EP-day low,,"gap +34.7%, 74.0× avg volume, neglected (down over prior 3 mo)"
+ep,SKIL,Skillsoft Corp,Consumer Defensive,5.28,44.7,1.63,3.3,6449777,7.7,79,5.7,3.72,34.6,EP-day low,,"up 44.7% on the day, 7.7× avg volume, neglected (down over prior 3 mo)"
+ep,IA,Innovative Solutions And Support Inc,Industrials,25.98,29.4,5.9,-8.0,1195401,5.5,97,26.21,18.47,29.5,EP-day low,earnings 2026-12-17 pre-market,"up 29.4% on the day, 5.5× avg volume, from a 32% 3-mo base"
+ep,KYTX,Kyverna Therapeutics Inc,Healthcare,6.28,26.6,1.32,3.6,4207820,4.5,97,6.33,5.1,19.3,EP-day low,,"up 26.6% on the day, 4.5× avg volume, neglected (down over prior 3 mo)"
+ep,MEI,Methode Electronics Inc,Technology,7.81,37.7,2.14,23.5,4629208,4.2,66,8.25,6.96,15.5,EP-day low,,"gap +23.5%, 4.2× avg volume, neglected (down over prior 3 mo)"
+ep,WOLF,Wolfspeed Inc,Technology,29.58,36.7,7.94,28.9,14458712,4.1,92,29.88,26.16,12.4,EP-day low,,"gap +28.9%, 4.1× avg volume, neglected (down over prior 3 mo)"
+ep,FBYD,Falcon's Beyond Global Inc,Industrials,6.66,13.3,0.78,-2.4,730985,3.5,76,6.98,5.67,18.7,EP-day low,,"up 13.3% on the day, 3.5× avg volume, neglected (down over prior 3 mo)"
+ep,JILL,J.Jill Inc,Consumer Cyclical,11.95,15.9,1.64,1.8,879428,3.4,95,12.04,10.47,13.0,EP-day low,,"up 15.9% on the day, 3.4× avg volume, neglected (down over prior 3 mo)"
+ep,SPTX,Seaport Therapeutics Inc,Healthcare,22.37,14.2,2.78,1.0,886727,3.3,79,23.16,19.37,16.3,EP-day low,,"up 14.2% on the day, 3.3× avg volume, neglected (down over prior 3 mo)"
+ep,KODK,Eastman Kodak Co,Industrials,9.85,11.0,0.98,3.0,3635717,3.2,90,9.94,9.14,8.0,EP-day low,,"up 11.0% on the day, 3.2× avg volume, neglected (down over prior 3 mo)"
+ep,KMX,Carmax Inc,Consumer Cyclical,56.29,13.9,6.87,7.2,7540534,3.1,72,58.31,51.11,12.3,EP-day low,earnings 2026-12-17 pre-market,"up 13.9% on the day, 3.1× avg volume, from a 34% 3-mo base, neglected (down over prior 3 mo)"
+epe,KMX,Carmax Inc,Consumer Cyclical,56.29,13.9,6.87,7.2,7540534,3.1,72,58.31,51.11,12.3,EP-day low,earnings 2026-12-17 pre-market,"up 13.9% on the day, 3.1× avg volume, from a 34% 3-mo base, neglected (down over prior 3 mo), earnings 2026-12-17 pre-market, closed at 72% of range"
+epe,IA,Innovative Solutions And Support Inc,Industrials,25.98,29.4,5.9,-8.0,1195401,5.5,97,26.21,18.47,29.5,EP-day low,earnings 2026-12-17 pre-market,"up 29.4% on the day, 5.5× avg volume, from a 32% 3-mo base, earnings 2026-12-17 pre-market, closed at 97% of range"
+mb,OCC,Optical Cable Corp,Technology,12.86,59.8,4.81,34.7,8654255,74.0,60,14.25,10.8,24.1,day low,,+59.8% on vol > yesterday after ranges contracting
+mb,MEI,Methode Electronics Inc,Technology,7.81,37.7,2.14,23.5,4629208,4.2,66,8.25,6.96,15.5,day low,,+37.7% on vol > yesterday after quiet 3 days & ranges contracting
+mb,AIIO,Robo.ai Inc,Technology,9.98,33.6,2.51,1.5,345490,2.7,72,10.91,7.58,30.5,day low,,+33.6% on vol > yesterday after NR7 yesterday & ranges contracting
+mb,NCT,Intercont (Cayman) Ltd,Industrials,7.95,30.9,1.88,5.2,420253,0.2,82,8.38,6.0,28.3,day low,,+30.9% on vol > yesterday after NR7 yesterday & ranges contracting
+mb,SPWR,SunPower Inc,Technology,6.12,26.7,1.29,0.0,430665,0.2,79,6.48,4.83,25.3,day low,,+26.7% on vol > yesterday after NR7 yesterday
+mb,CDNL,Cardinal Infrastructure Group Inc,Industrials,6.05,23.7,1.16,4.3,1897572,1.0,98,6.08,5.1,16.0,day low,,+23.7% on vol > yesterday after NR7 yesterday & ranges contracting
+mb,ARQQ,Arqit Quantum Inc,Technology,16.87,20.8,2.9,5.3,1479534,1.8,96,16.98,14.28,15.9,day low,,+20.8% on vol > yesterday after ranges contracting
+mb,EAF,GrafTech International Ltd,Industrials,7.89,18.5,1.23,2.1,407317,0.9,94,7.96,6.87,13.6,day low,,+18.5% on vol > yesterday after ranges contracting
+mb,GENB,Generate Biomedicines Inc,Healthcare,13.53,17.3,2.0,3.0,1029746,1.1,92,13.68,11.88,13.1,day low,,+17.3% on vol > yesterday after ranges contracting
+mb,GRRR,Gorilla Technology Group Inc,Technology,6.27,17.0,0.91,5.8,1296616,1.0,84,6.4,5.65,11.5,day low,,+17.0% on vol > yesterday after ranges contracting
+mb,CMPS,Compass Pathways Plc ADR,Healthcare,11.21,16.6,1.6,2.5,5518275,1.7,97,11.26,9.85,12.4,day low,,+16.6% on vol > yesterday after NR7 yesterday
+mb,HPP,Hudson Pacific Properties Inc,Real Estate,7.94,16.4,1.12,-1.0,1192880,1.4,83,8.2,6.76,17.5,day low,,+16.4% on vol > yesterday after ranges contracting
+mb,GLXY,Galaxy Digital Inc,Financial,10.48,16.2,1.46,7.4,14650014,1.6,98,10.51,9.67,7.9,day low,,+16.2% on vol > yesterday after NR7 yesterday & ranges contracting
+mb,KZIA,Kazia Therapeutics Limited ADR,Healthcare,5.24,16.2,0.73,2.7,220685,0.9,100,5.25,4.63,11.6,day low,,+16.2% on vol > yesterday after quiet 3 days & ranges contracting
+mb,CRDO,Credo Technology Group Holding Ltd,Technology,107.14,15.7,14.51,5.4,12355761,1.4,94,107.78,97.17,9.8,day low,,+15.7% on vol > yesterday after ranges contracting
+mb,ALAB,Astera Labs Inc,Technology,237.81,14.7,30.4,6.4,5806558,1.2,94,238.97,218.48,8.6,day low,,+14.7% on vol > yesterday after ranges contracting
+mb,SPTX,Seaport Therapeutics Inc,Healthcare,22.37,14.2,2.78,1.0,886727,3.3,79,23.16,19.37,16.3,day low,,+14.2% on vol > yesterday after quiet 3 days
+mb,PENG,Penguin Solutions Inc,Technology,43.29,14.1,5.34,6.4,2304888,0.7,94,43.51,40.15,7.7,day low,,+14.1% on vol > yesterday after ranges contracting
+mb,CLSK,Cleanspark Inc,Financial,5.07,13.8,0.61,7.8,25656484,1.3,66,5.24,4.77,8.8,day low,,+13.8% on vol > yesterday after ranges contracting
+mb,AMBQ,Ambiq Micro Inc,Technology,51.41,13.7,6.2,4.4,592586,1.3,100,51.42,47.19,8.2,day low,,+13.7% on vol > yesterday after ranges contracting
+mb,AEHR,Aehr Test Systems,Technology,55.01,13.1,6.38,6.9,1852504,0.7,98,55.11,50.9,7.6,day low,,+13.1% on vol > yesterday after ranges contracting
+mb,AGPU,Axe Compute Inc,Technology,5.7,12.9,0.65,4.8,316132,1.3,81,5.83,5.21,10.4,day low,,+12.9% on vol > yesterday after ranges contracting
+mb,ASTS,AST SpaceMobile Inc,Technology,25.96,12.8,2.94,5.9,16435136,0.9,81,26.36,24.25,8.0,day low,,+12.8% on vol > yesterday after quiet 3 days & ranges contracting
+mb,CLB,Core Laboratories Inc,Energy,8.41,12.7,0.95,2.4,1815640,2.3,100,8.42,7.6,9.6,day low,,+12.7% on vol > yesterday after NR7 yesterday
+mb,AGEN,Agenus Inc,Healthcare,7.56,12.7,0.85,1.6,978396,1.3,81,7.75,6.78,12.5,day low,,+12.7% on vol > yesterday after ranges contracting
+mb,TEM,Tempus AI Inc,Healthcare,65.79,12.7,7.42,8.1,7916850,1.3,86,66.45,61.95,6.8,day low,,+12.7% on vol > yesterday after ranges contracting
+mb,ALMU,Aeluma Inc,Technology,5.24,12.2,0.57,4.3,866975,1.3,80,5.35,4.85,9.2,day low,,+12.2% on vol > yesterday after ranges contracting
+mb,HOOD,Robinhood Markets Inc,Financial,72.43,12.1,7.83,4.5,25140861,1.3,98,72.56,67.02,7.6,day low,,+12.1% on vol > yesterday after ranges contracting
+mb,TTMI,TTM Technologies Inc,Technology,74.09,12.0,7.92,6.1,3647995,0.9,88,74.65,70.18,6.0,day low,,+12.0% on vol > yesterday after ranges contracting
+mb,AOSL,Alpha & Omega Semiconductor Ltd,Technology,27.62,11.9,2.93,5.4,549856,1.0,84,28.02,25.62,8.5,day low,,+11.9% on vol > yesterday after ranges contracting
+mb,NVDA,NVIDIA Corp,Technology,137.77,11.8,14.49,5.8,382040245,1.6,91,138.47,130.39,5.8,day low,,+11.8% on vol > yesterday after ranges contracting
+mb,SENS,Senseonics Holdings Inc,Healthcare,11.64,11.8,1.23,1.4,697351,0.7,99,11.66,10.5,9.9,day low,,+11.8% on vol > yesterday after ranges contracting
+mb,AMD,Advanced Micro Devices Inc,Technology,507.18,11.6,52.73,4.1,30957873,1.0,94,509.39,471.96,7.3,day low,,+11.6% on vol > yesterday after ranges contracting
+mb,QUBT,Quantum Computing Inc,Technology,5.63,11.5,0.58,4.1,7529158,0.9,96,5.65,5.25,7.0,day low,,+11.5% on vol > yesterday after ranges contracting
+mb,NN,NextNav Inc,Technology,9.75,11.4,1.0,2.5,2955502,0.9,94,9.82,8.93,8.9,day low,,+11.4% on vol > yesterday after ranges contracting
+mb,ALIT,Alight Inc,Technology,9.76,11.3,0.99,0.3,1045102,1.6,95,9.83,8.54,13.0,day low,,+11.3% on vol > yesterday after ranges contracting
+mb,ZBIO,Zenas Biopharma Inc,Healthcare,25.07,11.3,2.54,1.2,812917,1.6,82,25.7,22.25,13.4,day low,,+11.3% on vol > yesterday after ranges contracting
+mb,PS,Pershing Square Inc,Financial,34.46,11.1,3.44,2.1,1335055,1.9,87,34.91,31.67,9.2,day low,,+11.1% on vol > yesterday after ranges contracting
+mb,UMAC,Unusual Machines Inc,Technology,10.72,11.1,1.07,5.2,1866598,0.6,94,10.77,10.06,6.5,day low,,+11.1% on vol > yesterday after ranges contracting
+mb,DTIL,Precision Biosciences Inc,Healthcare,8.12,10.8,0.79,1.8,618984,1.7,66,8.47,7.46,11.8,day low,,+10.8% on vol > yesterday after quiet 3 days
+mb,BLZE,Backblaze Inc,Technology,10.01,10.7,0.97,4.8,1140454,0.5,92,10.08,9.3,7.6,day low,,+10.7% on vol > yesterday after quiet 3 days
+mb,ONTO,Onto Innovation Inc,Technology,194.26,10.6,18.6,5.2,1863663,1.8,87,195.71,184.52,5.7,day low,,+10.6% on vol > yesterday after ranges contracting
+mb,NLST,Netlist Inc,Technology,5.41,10.6,0.52,0.2,2445411,1.3,100,5.42,4.79,11.5,day low,,+10.6% on vol > yesterday after quiet 3 days & ranges contracting
+mb,BE,Bloom Energy Corp,Industrials,212.21,10.5,20.19,5.9,15751274,1.0,72,216.0,202.25,6.4,day low,,+10.5% on vol > yesterday after ranges contracting
+mb,GDS,GDS Holdings Limited ADR,Technology,14.4,10.5,1.37,4.0,4668674,1.4,87,14.55,13.44,7.6,day low,,+10.5% on vol > yesterday after NR7 yesterday & ranges contracting
+mb,RMIX,Suncrete Inc,Basic Materials,6.66,10.4,0.63,0.8,904538,1.1,98,6.68,6.01,9.8,day low,,+10.4% on vol > yesterday after ranges contracting
+mb,SMCI,Super Micro Computer Inc,Technology,25.44,10.4,2.4,3.5,35852245,0.9,98,25.49,23.84,6.4,day low,,+10.4% on vol > yesterday after ranges contracting
+mb,IONQ,IonQ Inc,Technology,33.05,10.3,3.08,1.1,27470966,1.0,91,33.31,30.39,8.7,day low,,+10.3% on vol > yesterday after NR7 yesterday & ranges contracting
+mb,ORIC,ORIC Pharmaceuticals Inc,Healthcare,9.15,10.2,0.85,1.4,2268925,1.4,91,9.23,8.4,8.9,day low,,+10.2% on vol > yesterday after ranges contracting
+mb,PHAT,Phathom Pharmaceuticals Inc,Healthcare,5.94,10.2,0.55,1.9,1140868,0.8,85,6.03,5.49,8.8,day low,,+10.2% on vol > yesterday after ranges contracting
+mb,ENLT,Enlight Renewable Energy Ltd,Utilities,84.49,10.0,7.7,6.4,240735,1.3,97,84.58,81.68,3.4,day low,,+10.0% on vol > yesterday after quiet 3 days & NR7 yesterday
+mb,SWMR,Swarmer Inc,Technology,6.22,9.9,0.56,2.7,661211,1.2,75,6.44,5.57,13.4,day low,,+9.9% on vol > yesterday after ranges contracting
+mb,GOSS,Gossamer Bio Inc,Healthcare,9.5,9.8,0.85,-0.3,201282,0.9,88,9.66,8.4,13.0,day low,,+9.8% on vol > yesterday after ranges contracting
+mb,DNA,Ginkgo Bioworks Holdings Inc,Healthcare,6.99,9.7,0.62,7.4,1807853,0.8,68,7.1,6.79,4.2,day low,,+9.7% on vol > yesterday after ranges contracting
+mb,TTI,Tetra Technologies Inc,Energy,5.64,9.7,0.5,2.5,9345404,3.6,79,5.75,5.26,8.4,day low,,+9.7% on vol > yesterday after NR7 yesterday
+mb,VSTM,Verastem Inc,Healthcare,8.58,9.6,0.75,2.0,2583884,0.6,99,8.6,7.87,8.3,day low,,+9.6% on vol > yesterday after quiet 3 days & NR7 yesterday & ranges contracting
+mb,EQPT,Equipmentshare.Com Inc,Industrials,18.13,9.6,1.59,2.5,4177476,1.1,84,18.36,16.96,7.6,day low,,+9.6% on vol > yesterday after ranges contracting
+mb,ON,ON Semiconductor Corp,Technology,70.8,9.5,6.15,3.8,11860210,1.1,96,71.01,66.55,6.3,day low,,+9.5% on vol > yesterday after ranges contracting
+mb,ZETA,Zeta Global Holdings Corp,Technology,37.58,9.5,3.26,4.2,5180420,1.0,85,38.03,35.16,7.5,day low,,+9.5% on vol > yesterday after ranges contracting
+mb,AXTI,AXT Inc,Technology,38.56,9.4,3.3,7.9,8280010,0.8,83,38.85,37.17,4.3,day low,,+9.4% on vol > yesterday after ranges contracting
+mb,SDGR,Schrodinger Inc,Healthcare,25.8,9.4,2.21,3.9,1084573,0.6,93,25.94,24.11,7.0,day low,,+9.4% on vol > yesterday after ranges contracting
+mb,NTLA,Intellia Therapeutics Inc,Healthcare,10.02,9.2,0.84,4.7,4221713,0.8,77,10.17,9.55,6.0,day low,,+9.2% on vol > yesterday after ranges contracting
+mb,MRAM,Everspin Technologies Inc,Technology,12.65,9.1,1.06,4.4,413663,0.6,96,12.69,12.08,4.7,day low,,+9.1% on vol > yesterday after ranges contracting
+mb,MTZ,Mastec Inc,Industrials,186.99,9.1,15.52,5.0,2370137,1.4,97,187.2,180.0,3.8,day low,,+9.1% on vol > yesterday after ranges contracting
+mb,MAMA,Mama's Creations Inc,Consumer Defensive,9.87,8.9,0.81,-0.1,1605273,1.7,90,9.97,9.05,9.1,day low,,+8.9% on vol > yesterday after ranges contracting
+mb,HELE,Helen of Troy Ltd,Consumer Defensive,34.99,8.9,2.85,-1.1,510094,1.0,95,35.16,31.67,9.9,day low,,+8.9% on vol > yesterday after quiet 3 days & ranges contracting
+mb,AGMB,AgomAb Therapeutics NV ADR,Healthcare,6.24,8.8,0.51,4.5,147407,0.7,92,6.31,5.63,10.6,day low,,+8.8% on vol > yesterday after ranges contracting
+mb,OKLO,Oklo Inc,Utilities,20.22,8.7,1.62,5.4,9051296,0.9,71,20.52,19.5,4.9,day low,,+8.7% on vol > yesterday after quiet 3 days & ranges contracting
+mb,ASX,ASE Technology Holding CoLtd ADR,Technology,33.84,8.7,2.72,4.9,11505564,1.1,87,34.04,32.5,4.5,day low,,+8.7% on vol > yesterday after ranges contracting
+mb,NNE,Nano Nuclear Energy Inc,Industrials,7.04,8.6,0.56,6.9,2604575,1.2,79,7.11,6.82,4.0,day low,,+8.6% on vol > yesterday after ranges contracting
+mb,GPRE,Green Plains Inc,Basic Materials,13.38,8.3,1.02,1.4,2181310,1.5,97,13.42,12.49,6.9,day low,,+8.3% on vol > yesterday after quiet 3 days & ranges contracting
+mb,ADIG,ADI Global Distribution Inc,Technology,9.37,8.3,0.72,0.5,1579512,1.5,85,9.53,8.54,10.3,day low,,+8.3% on vol > yesterday after ranges contracting
+mb,INBX,Inhibrx Biosciences Inc,Healthcare,76.77,8.2,5.81,1.6,207078,0.8,92,77.19,72.06,6.6,day low,,+8.2% on vol > yesterday after ranges contracting
+mb,AD,Array Digital Infrastructure Inc,Communication Services,37.41,8.2,2.85,3.8,535970,1.5,92,37.58,35.59,5.3,day low,,+8.2% on vol > yesterday after quiet 3 days & ranges contracting
+mb,CE,Celanese Corp,Basic Materials,44.09,8.1,3.3,3.7,2992555,1.8,85,44.5,41.89,5.8,day low,,+8.1% on vol > yesterday after NR7 yesterday & ranges contracting
+mb,NXPI,NXP Semiconductors NV,Technology,272.76,8.0,20.1,3.3,5186640,1.0,94,273.62,258.73,5.4,day low,,+8.0% on vol > yesterday after ranges contracting
+mb,VPG,Vishay Precision Group Inc,Technology,53.66,7.8,3.88,4.4,359548,1.1,95,53.79,51.5,4.2,day low,,+7.8% on vol > yesterday after ranges contracting
+mb,RUN,Sunrun Inc,Technology,7.71,7.8,0.56,1.4,7892715,0.8,98,7.73,7.16,7.3,day low,,+7.8% on vol > yesterday after quiet 3 days & ranges contracting
+mb,PDFS,PDF Solutions Inc,Technology,38.76,7.8,2.79,5.1,479455,0.8,78,39.11,37.56,3.9,day low,,+7.8% on vol > yesterday after ranges contracting
+mb,ALHC,Alignment Healthcare Inc,Healthcare,7.04,7.6,0.5,0.3,2869729,0.5,92,7.09,6.55,7.5,day low,,+7.6% on vol > yesterday after quiet 3 days & ranges contracting
+mb,ACMR,ACM Research Inc,Technology,41.39,7.6,2.92,5.5,1163093,1.0,89,41.54,40.23,3.1,day low,,+7.6% on vol > yesterday after ranges contracting
+mb,SAIL,Sailpoint Inc,Technology,25.68,7.6,1.81,1.4,8136573,1.4,90,25.9,23.83,8.0,day low,,+7.6% on vol > yesterday after quiet 3 days
+mb,WYFI,Whitefiber Inc,Technology,10.4,7.5,0.73,3.8,1256824,0.7,57,10.78,9.9,8.1,day low,,+7.5% on vol > yesterday after ranges contracting
+mb,TER,Teradyne Inc,Technology,255.2,7.4,17.51,6.2,3777793,1.0,84,256.6,247.69,3.5,day low,,+7.4% on vol > yesterday after ranges contracting
+mb,KLAC,KLA Corp,Technology,151.3,7.4,10.39,4.9,12270669,0.9,91,151.75,146.8,3.3,day low,,+7.4% on vol > yesterday after NR7 yesterday
+mb,ABCL,AbCellera Biologics Inc,Healthcare,11.76,7.4,0.82,3.5,2856191,0.9,70,11.95,11.33,5.1,day low,,+7.4% on vol > yesterday after ranges contracting
+mb,NTAP,Netapp Inc,Technology,190.74,7.4,13.12,2.6,2738596,1.3,81,192.77,182.04,5.6,day low,,+7.4% on vol > yesterday after ranges contracting
+mb,MCHP,Microchip Technology Inc,Technology,63.6,7.3,4.3,2.7,17760309,1.2,92,63.88,60.62,5.1,day low,,+7.3% on vol > yesterday after ranges contracting
+mb,QBTS,D-Wave Quantum Inc,Technology,9.32,7.2,0.63,4.4,17885982,1.0,59,9.53,9.04,5.0,day low,,+7.2% on vol > yesterday after quiet 3 days & ranges contracting
+mb,AMAT,Applied Materials Inc,Technology,326.57,7.1,21.67,5.0,8339619,1.0,90,327.52,317.82,3.0,day low,,+7.1% on vol > yesterday after ranges contracting
+mb,PI,Impinj Inc,Technology,207.92,7.1,13.76,2.8,612612,1.5,80,210.35,198.48,5.6,day low,,+7.1% on vol > yesterday after quiet 3 days
+mb,FWRD,Forward Air Corp,Industrials,22.62,7.1,1.49,1.1,279288,0.6,95,22.71,21.13,6.9,day low,,+7.1% on vol > yesterday after NR7 yesterday
+mb,TSM,Taiwan Semiconductor Manufacturing ADR,Technology,357.07,7.1,23.67,3.4,15712111,1.0,95,357.83,343.7,3.9,day low,,+7.1% on vol > yesterday after ranges contracting
+mb,VICR,Vicor Corp,Technology,146.65,7.0,9.64,6.5,658219,0.7,59,148.61,143.89,3.2,day low,,+7.0% on vol > yesterday after ranges contracting
+mb,AMSC,American Superconductor Corp,Industrials,26.54,7.0,1.73,4.0,711608,0.9,93,26.61,25.8,3.0,day low,,+7.0% on vol > yesterday after ranges contracting
+mb,ERO,Ero Copper Corp,Basic Materials,21.26,6.8,1.36,3.0,2081914,1.3,92,21.36,20.17,5.5,day low,,+6.8% on vol > yesterday after ranges contracting
+mb,REF,Reformation Inc,Consumer Cyclical,19.23,6.8,1.23,0.1,770505,1.3,95,19.31,17.91,7.2,day low,,+6.8% on vol > yesterday after ranges contracting
+mb,OOMA,Ooma Inc,Technology,24.04,6.7,1.51,1.3,518821,1.6,93,24.14,22.84,5.3,day low,,+6.7% on vol > yesterday after NR7 yesterday
+mb,LIME,Neutron Holdings Inc,Industrials,16.05,6.7,1.01,-0.3,1094359,1.6,76,16.4,15.0,8.5,day low,,+6.7% on vol > yesterday after ranges contracting
+mb,ORN,Orion Group Holdings Inc,Industrials,7.14,6.7,0.45,1.6,378717,0.7,84,7.21,6.8,5.6,day low,,+6.7% on vol > yesterday after quiet 3 days & ranges contracting
+mb,WERN,Werner Enterprises Inc,Industrials,26.36,6.6,1.63,-0.2,1905508,2.1,98,26.41,24.68,6.5,day low,,+6.6% on vol > yesterday after quiet 3 days & ranges contracting
+mb,POWI,Power Integrations Inc,Technology,45.99,6.5,2.81,3.3,874479,1.1,99,46.01,44.44,3.4,day low,,+6.5% on vol > yesterday after ranges contracting
+mb,SPIR,Spire Global Inc,Industrials,7.17,6.5,0.44,4.9,673424,1.2,52,7.29,7.05,3.2,day low,,+6.5% on vol > yesterday after ranges contracting
+mb,HBM,Hudbay Minerals Inc,Basic Materials,18.83,6.5,1.15,4.0,4322784,0.9,87,18.93,18.2,3.8,day low,,+6.5% on vol > yesterday after NR7 yesterday & ranges contracting
+mb,PLTR,Palantir Technologies Inc,Technology,194.8,6.5,11.84,2.2,19848171,0.9,88,195.96,186.75,4.7,day low,,+6.5% on vol > yesterday after NR7 yesterday & ranges contracting
+mb,CRNC,Cerence Inc,Technology,8.79,6.4,0.53,2.9,587237,0.8,73,8.93,8.43,5.5,day low,,+6.4% on vol > yesterday after quiet 3 days
+mb,SIMO,Silicon Motion Technology Corp ADR,Technology,166.29,6.3,9.85,4.8,835490,0.9,84,167.65,158.91,5.2,day low,,+6.3% on vol > yesterday after ranges contracting
+mb,OSCR,Oscar Health Inc,Healthcare,25.57,6.3,1.51,0.4,6081525,1.2,79,25.94,24.19,6.7,day low,,+6.3% on vol > yesterday after ranges contracting
+mb,IDYA,Ideaya Biosciences Inc,Healthcare,27.78,6.3,1.65,1.5,1788883,1.8,82,28.06,26.53,5.4,day low,,+6.3% on vol > yesterday after ranges contracting
+mb,BLSH,Bullish,Technology,24.03,6.2,1.4,3.9,1758063,1.0,78,24.34,22.97,5.6,day low,,+6.2% on vol > yesterday after NR7 yesterday
+mb,ANDE,Andersons Inc,Consumer Defensive,42.98,6.2,2.52,0.9,389424,0.9,89,43.25,40.84,5.6,day low,,+6.2% on vol > yesterday after quiet 3 days & ranges contracting
+mb,RARE,Ultragenyx Pharmaceutical Inc,Healthcare,19.69,6.1,1.13,1.3,1808946,0.6,99,19.71,18.75,4.8,day low,,+6.1% on vol > yesterday after NR7 yesterday
+mb,AEIS,Advanced Energy Industries Inc,Industrials,232.56,6.1,13.28,4.0,730075,1.1,71,234.49,227.87,2.8,day low,,+6.1% on vol > yesterday after ranges contracting
+mb,AGX,Argan Inc,Industrials,347.33,6.1,19.97,3.9,321016,1.1,76,349.98,339.0,3.1,day low,,+6.1% on vol > yesterday after ranges contracting
+mb,NMAX,Newsmax Inc,Communication Services,6.63,6.1,0.38,1.1,945551,1.1,97,6.65,6.32,4.8,day low,,+6.1% on vol > yesterday after ranges contracting
+mb,AXON,Axon Enterprise Inc,Industrials,414.61,6.0,23.33,-1.2,1735507,1.2,89,418.4,385.06,8.0,day low,,+6.0% on vol > yesterday after quiet 3 days
+mb,COHU,Cohu Inc,Technology,43.71,6.0,2.47,5.7,899711,0.8,57,44.3,42.95,3.0,day low,,+6.0% on vol > yesterday after ranges contracting
+mb,WW,WW International Inc,Healthcare,7.92,5.9,0.44,0.8,253267,0.9,66,8.16,7.48,8.2,day low,,+5.9% on vol > yesterday after ranges contracting
+mb,KC,Kingsoft Cloud Holdings Ltd ADR,Technology,7.32,5.9,0.41,3.6,3135051,2.1,76,7.42,7.05,4.8,day low,,+5.9% on vol > yesterday after quiet 3 days & NR7 yesterday & ranges contracting
+mb,TGB,Trekor Metals Ltd,Basic Materials,6.07,5.9,0.34,3.3,4083743,1.0,83,6.13,5.82,4.9,day low,,+5.9% on vol > yesterday after NR7 yesterday & ranges contracting
+mb,CLW,Clearwater Paper Corp,Basic Materials,17.36,5.9,0.96,-1.5,127571,0.5,97,17.4,16.43,5.5,day low,,+5.9% on vol > yesterday after quiet 3 days & ranges contracting
+mb,VIST,Vista Energy SAB de CV ADR,Energy,51.31,5.8,2.81,1.9,1084935,0.9,89,51.61,49.01,5.0,day low,,+5.8% on vol > yesterday after quiet 3 days
+mb,HNRG,Hallador Energy Co,Utilities,9.69,5.7,0.52,1.9,985941,0.9,77,9.83,9.24,5.9,day low,,+5.7% on vol > yesterday after quiet 3 days & ranges contracting
+mb,BHVN,Biohaven Ltd,Healthcare,14.11,5.6,0.75,0.9,3074352,1.1,68,14.46,13.39,7.3,day low,,+5.6% on vol > yesterday after quiet 3 days & ranges contracting
+mb,NKTR,Nektar Therapeutics,Healthcare,28.46,5.6,1.52,1.7,927281,1.2,56,29.29,27.41,6.4,day low,,+5.6% on vol > yesterday after NR7 yesterday
+mb,SBC,SBC Medical Group Holdings Inc,Industrials,6.39,5.6,0.34,0.2,286499,0.9,98,6.41,5.9,7.8,day low,,+5.6% on vol > yesterday after ranges contracting
+mb,ANRO,Alto Neuroscience Inc,Healthcare,34.86,5.6,1.84,2.5,922355,1.4,58,35.69,33.72,5.5,day low,,+5.6% on vol > yesterday after NR7 yesterday
+mb,ETON,Eton Pharmaceuticals Inc,Healthcare,70.35,5.6,3.7,1.3,506508,0.8,89,70.77,66.92,5.4,day low,,+5.6% on vol > yesterday after NR7 yesterday
+mb,OPRX,OptimizeRx Corp,Healthcare,8.06,5.5,0.42,0.7,383523,1.6,79,8.18,7.65,6.4,day low,,+5.5% on vol > yesterday after ranges contracting
+mb,CCJ,Cameco Corp,Energy,67.82,5.5,3.53,2.5,3450579,0.9,94,67.96,65.87,3.1,day low,,+5.5% on vol > yesterday after quiet 3 days & ranges contracting
+mb,TDS,Telephone And Data Systems Inc,Communication Services,34.31,5.5,1.79,2.2,1366068,0.9,100,34.32,32.72,4.6,day low,,+5.5% on vol > yesterday after quiet 3 days
+mb,OBIO,Orchestra BioMed Holdings Inc,Healthcare,9.01,5.5,0.47,0.9,669062,1.2,59,9.34,8.55,8.4,day low,,+5.5% on vol > yesterday after NR7 yesterday
+mb,IBKR,Interactive Brokers Group Inc,Financial,80.27,5.4,4.12,2.8,5610088,1.2,87,80.7,77.54,3.9,day low,,+5.4% on vol > yesterday after NR7 yesterday & ranges contracting
+mb,TNGX,Tango Therapeutics Inc,Healthcare,27.13,5.4,1.39,2.7,2677144,0.8,57,28.0,25.99,7.1,day low,,+5.4% on vol > yesterday after NR7 yesterday & ranges contracting
+mb,RCUS,Arcus Biosciences Inc,Healthcare,17.18,5.4,0.88,1.8,2777524,1.3,83,17.33,16.53,4.5,day low,,+5.4% on vol > yesterday after NR7 yesterday
+mb,ZVRA,Zevra Therapeutics Inc,Healthcare,9.72,5.4,0.5,0.9,975752,1.1,100,9.73,9.28,4.5,day low,,+5.4% on vol > yesterday after quiet 3 days & NR7 yesterday & ranges contracting
+mb,IDR,Idaho Strategic Resources Inc,Basic Materials,15.32,5.4,0.78,1.5,270382,0.9,84,15.44,14.76,4.3,day low,,+5.4% on vol > yesterday after ranges contracting
+mb,TRAX,First Tracks Biotherapeutics Inc,Healthcare,51.44,5.3,2.6,1.2,1153685,1.3,91,51.67,49.31,4.5,day low,,+5.3% on vol > yesterday after ranges contracting
+mb,MTRX,Matrix Service Co,Industrials,7.78,5.3,0.39,1.4,299499,0.7,76,7.88,7.49,4.8,day low,,+5.3% on vol > yesterday after quiet 3 days & NR7 yesterday & ranges contracting
+mb,IMTX,Immatics N.V,Healthcare,6.6,5.3,0.33,2.1,905508,0.9,59,6.75,6.4,5.0,day low,,+5.3% on vol > yesterday after quiet 3 days & ranges contracting
+mb,ECHO,EchoStar Corp,Communication Services,99.9,5.3,5.07,1.8,5775301,1.4,74,101.44,95.64,5.7,day low,,+5.3% on vol > yesterday after quiet 3 days & NR7 yesterday & ranges contracting
+mb,KLRA,Kailera Therapeutics Inc,Healthcare,14.46,5.2,0.71,2.1,1054976,1.2,54,14.83,14.04,5.3,day low,,+5.2% on vol > yesterday after quiet 3 days & ranges contracting
+mb,GOOGL,Alphabet Inc,Communication Services,279.92,5.2,13.92,1.9,35127656,1.0,91,280.86,270.91,3.5,day low,,+5.2% on vol > yesterday after quiet 3 days & ranges contracting
+mb,UNF,Unifirst Corp,Industrials,196.75,5.2,9.78,0.3,321867,1.0,97,197.08,187.9,4.7,day low,,+5.2% on vol > yesterday after quiet 3 days & ranges contracting
+mb,SNPS,Synopsys Inc,Technology,474.32,5.1,23.2,3.1,2054768,1.0,95,475.01,462.4,2.7,day low,,+5.1% on vol > yesterday after NR7 yesterday
+mb,SA,Seabridge Gold Inc,Basic Materials,21.48,5.1,1.05,1.5,1254867,1.3,63,21.97,20.67,5.9,day low,,+5.1% on vol > yesterday after ranges contracting
+mb,DRTS,Alpha Tau Medical Ltd,Healthcare,12.6,5.1,0.61,0.9,531516,1.0,78,12.75,12.1,5.0,day low,,+5.1% on vol > yesterday after ranges contracting
+mb,AMSF,Amerisafe Inc,Financial,16.6,5.1,0.8,-0.3,371454,0.9,93,16.68,15.66,6.0,day low,,+5.1% on vol > yesterday after NR7 yesterday
+mb,SKE,Skeena Resources Ltd,Basic Materials,28.98,5.1,1.4,1.3,1011080,1.6,91,29.11,27.77,4.6,day low,,+5.1% on vol > yesterday after ranges contracting
+mb,MUX,McEwen Inc,Basic Materials,9.91,5.1,0.48,1.8,1111155,0.9,88,9.98,9.46,5.2,day low,,+5.1% on vol > yesterday after ranges contracting
+mb,GOOG,Alphabet Inc,Communication Services,275.29,5.1,13.33,2.1,27327644,1.2,87,276.5,266.92,3.5,day low,,+5.1% on vol > yesterday after quiet 3 days & ranges contracting
+mb,LAW,CS Disco Inc,Technology,5.86,5.0,0.28,1.3,435909,1.3,94,5.89,5.52,6.1,day low,,+5.0% on vol > yesterday after ranges contracting
+mb,MTRN,Materion Corp,Basic Materials,207.34,5.0,9.94,3.3,343273,1.7,74,209.55,200.96,4.1,day low,,+5.0% on vol > yesterday after quiet 3 days
+mb,ASML,ASML Holding NV,Technology,1396.2,5.0,66.74,3.7,1841775,1.1,84,1400.03,1376.8,1.7,day low,,+5.0% on vol > yesterday after ranges contracting
+mb,ZUMZ,Zumiez Inc,Consumer Cyclical,11.28,5.0,0.54,-0.3,298629,1.1,85,11.4,10.68,6.2,day low,,+5.0% on vol > yesterday after NR7 yesterday & ranges contracting
+mb,DPC,DPC Holdings PLC,Industrials,36.72,4.9,1.73,2.1,1443068,0.9,66,37.41,35.4,5.3,day low,,+4.9% on vol > yesterday after quiet 3 days
+mb,PTRN,Pattern Group Inc,Consumer Cyclical,20.52,4.9,0.95,0.2,1888511,1.5,78,20.78,19.61,5.6,day low,,+4.9% on vol > yesterday after quiet 3 days & NR7 yesterday & ranges contracting
+mb,MGTX,MeiraGTx Holdings plc,Healthcare,8.71,4.9,0.41,1.6,1240111,1.6,73,8.89,8.25,7.1,day low,,+4.9% on vol > yesterday after NR7 yesterday
+mb,KN,Knowles Corp,Technology,35.04,4.9,1.63,1.9,933257,1.3,98,35.07,34.06,2.8,day low,,+4.9% on vol > yesterday after ranges contracting
+mb,GEO,Geo Group Inc,Industrials,34.53,4.9,1.62,-0.5,3196832,1.3,75,35.19,32.61,7.3,day low,,+4.9% on vol > yesterday after quiet 3 days
+mb,CORT,Corcept Therapeutics Inc,Healthcare,80.45,4.9,3.77,1.7,803267,0.8,91,80.77,77.49,4.0,day low,,+4.9% on vol > yesterday after quiet 3 days & NR7 yesterday & ranges contracting
+mb,HRMY,Harmony Biosciences Holdings Inc,Healthcare,37.08,4.8,1.69,2.7,1154439,1.2,60,37.86,35.91,5.1,day low,,+4.8% on vol > yesterday after quiet 3 days
+mb,KGS,Kodiak Gas Services Inc,Energy,44.95,4.8,2.06,3.5,2096559,1.1,69,45.5,43.76,3.8,day low,,+4.8% on vol > yesterday after ranges contracting
+mb,WCC,Wesco International Inc,Industrials,314.74,4.8,14.38,2.8,634853,0.9,84,315.89,308.84,2.2,day low,,+4.8% on vol > yesterday after ranges contracting
+mb,ENPH,Enphase Energy Inc,Technology,21.55,4.8,0.98,1.5,4862207,0.8,98,21.58,20.75,3.8,day low,,+4.8% on vol > yesterday after ranges contracting
+mb,CNC,Centene Corp,Healthcare,62.23,4.7,2.77,-0.2,5313556,1.0,88,62.63,59.37,5.2,day low,,+4.7% on vol > yesterday after quiet 3 days
+mb,MGM,MGM Resorts International,Consumer Cyclical,34.1,4.7,1.54,-0.5,5604302,1.2,84,34.45,32.34,6.1,day low,,+4.7% on vol > yesterday after quiet 3 days
+mb,DYN,Dyne Therapeutics Inc,Healthcare,19.08,4.7,0.85,4.5,3598615,1.4,78,19.3,18.33,5.0,day low,,+4.7% on vol > yesterday after quiet 3 days
+mb,AMBA,Ambarella Inc,Technology,34.54,4.6,1.52,2.7,2029179,1.0,64,35.09,33.57,4.3,day low,,+4.6% on vol > yesterday after ranges contracting
+mb,SII,Sprott Inc,Financial,100.95,4.6,4.43,1.5,130090,1.0,90,101.39,97.24,4.1,day low,,+4.6% on vol > yesterday after NR7 yesterday
+mb,ROG,Rogers Corp,Technology,126.07,4.5,5.44,1.9,227325,1.0,75,127.08,123.03,3.2,day low,,+4.5% on vol > yesterday after NR7 yesterday & ranges contracting
+mb,ASTH,Astrana Health Inc,Healthcare,30.2,4.5,1.3,-0.2,352463,0.9,96,30.28,28.53,5.8,day low,,+4.5% on vol > yesterday after ranges contracting
+mb,SEZL,Sezzle Inc,Financial,153.44,4.4,6.46,1.6,495960,0.9,63,156.86,147.61,5.9,day low,,+4.4% on vol > yesterday after NR7 yesterday
+mb,PTLO,Portillos Inc,Consumer Cyclical,5.2,4.4,0.22,-2.0,2115750,1.0,91,5.25,4.86,7.2,day low,,+4.4% on vol > yesterday after NR7 yesterday
+mb,NAVI,Navient Holdings Inc,Financial,5.43,4.4,0.23,0.1,2295774,1.1,81,5.5,5.14,6.4,day low,,+4.4% on vol > yesterday after ranges contracting
+mb,IOND,Ionic Digital Inc,Financial,56.13,4.4,2.39,2.3,340532,0.8,59,57.26,54.51,4.8,day low,,+4.4% on vol > yesterday after ranges contracting
+mb,CTVA,Corteva Inc,Basic Materials,7.91,4.4,0.33,0.0,18765321,0.8,90,7.96,7.54,5.2,day low,,+4.4% on vol > yesterday after quiet 3 days & NR7 yesterday & ranges contracting
+mb,PACS,PACS Group Inc,Healthcare,48.99,4.3,2.01,-0.6,756909,0.9,84,49.45,46.56,5.8,day low,,+4.3% on vol > yesterday after quiet 3 days
+mb,SYRE,Spyre Therapeutics Inc,Healthcare,110.52,4.3,4.58,2.2,1468627,1.3,84,111.12,107.5,3.2,day low,,+4.3% on vol > yesterday after quiet 3 days
+mb,XYL,Xylem Inc,Industrials,94.69,4.3,3.9,-0.9,3426149,1.2,100,94.72,89.58,5.4,day low,,+4.3% on vol > yesterday after NR7 yesterday
+mb,CENX,Century Aluminum Co,Basic Materials,26.88,4.3,1.1,3.6,1733169,0.9,63,27.15,26.44,2.6,day low,,+4.3% on vol > yesterday after ranges contracting
+mb,BHE,Benchmark Electronics Inc,Technology,61.86,4.3,2.53,2.9,424170,1.1,67,62.32,60.93,2.2,day low,,+4.3% on vol > yesterday after ranges contracting
+mb,EME,Emcor Group Inc,Industrials,681.35,4.3,28.11,2.7,422266,1.0,80,683.3,673.8,1.4,day low,,+4.3% on vol > yesterday after quiet 3 days & ranges contracting
+mb,AA,Alcoa Corp,Basic Materials,35.3,4.3,1.47,2.2,5369140,1.1,99,35.32,34.03,3.6,day low,,+4.3% on vol > yesterday after NR7 yesterday & ranges contracting
+mb,SYM,Symbotic Inc,Industrials,32.72,4.2,1.31,-0.1,5838984,2.6,84,33.14,30.6,7.6,day low,,+4.2% on vol > yesterday after ranges contracting
+mb,PL,Planet Labs PBC,Industrials,12.29,4.2,0.49,2.1,17185071,1.8,74,12.51,11.7,6.4,day low,,+4.2% on vol > yesterday after quiet 3 days
+mb,ANGI,Angi Inc,Communication Services,5.32,4.2,0.22,1.0,1192064,1.6,51,5.52,5.12,7.0,day low,,+4.2% on vol > yesterday after NR7 yesterday & ranges contracting
+mb,CSCO,Cisco Systems Inc,Technology,125.22,4.2,5.07,1.0,41537744,1.9,84,126.15,120.25,4.7,day low,,+4.2% on vol > yesterday after quiet 3 days
+mb,OCS,Oculis Holding AG,Healthcare,8.65,4.2,0.35,0.7,305433,0.7,54,8.91,8.36,6.0,day low,,+4.2% on vol > yesterday after ranges contracting
+mb,MLYS,Mineralys Therapeutics Inc,Healthcare,13.43,4.1,0.53,2.4,3469629,2.1,55,13.77,13.02,5.4,day low,,+4.1% on vol > yesterday after ranges contracting
+mb,WK,Workiva Inc,Technology,64.24,4.1,2.51,-0.6,1139259,1.4,97,64.34,60.95,5.3,day low,,+4.1% on vol > yesterday after NR7 yesterday & ranges contracting
+mb,MDB,MongoDB Inc,Technology,269.76,4.1,10.51,2.8,1679233,1.0,67,272.96,263.33,3.5,day low,,+4.1% on vol > yesterday after quiet 3 days & NR7 yesterday & ranges contracting
+mb,WEN,Wendy's Co,Consumer Cyclical,9.62,4.1,0.38,1.4,5930952,0.9,74,9.72,9.37,3.5,day low,,+4.1% on vol > yesterday after quiet 3 days
+mb,SXI,Standex International Corp,Industrials,222.17,4.1,8.76,1.8,134002,0.9,95,222.49,215.96,2.9,day low,,+4.1% on vol > yesterday after quiet 3 days & ranges contracting
+mb,SCCO,Southern Copper Corp,Basic Materials,139.35,4.1,5.45,3.4,3656390,2.6,95,139.47,137.41,1.5,day low,,+4.1% on vol > yesterday after NR7 yesterday
+mb,BHP,BHP Group Limited ADR,Basic Materials,73.66,4.0,2.86,1.9,3303854,1.0,95,73.76,71.9,2.5,day low,,+4.0% on vol > yesterday after NR7 yesterday
+mb,FSS,Federal Signal Corp,Industrials,121.83,4.0,4.69,0.8,588971,1.3,90,122.29,117.78,3.7,day low,,+4.0% on vol > yesterday after quiet 3 days
+mb,KKR,KKR & Co Inc,Financial,89.44,4.0,3.47,1.0,6685375,1.2,87,89.84,86.74,3.4,day low,,+4.0% on vol > yesterday after NR7 yesterday
+mb,XNCR,Xencor Inc,Healthcare,40.08,4.0,1.54,1.6,1367744,0.9,85,40.39,38.42,4.9,day low,,+4.0% on vol > yesterday after NR7 yesterday & ranges contracting
+mb,ZBRA,Zebra Technologies Corp,Technology,323.18,4.0,12.53,1.5,567725,1.0,95,323.66,314.92,2.7,day low,,+4.0% on vol > yesterday after ranges contracting
+vb,SKIL,Skillsoft Corp,Consumer Defensive,5.28,44.7,1.63,3.3,6449777,7.7,79,5.7,3.72,34.6,day low,,"7.7× avg volume, closed at 79% of range"
+vb,IA,Innovative Solutions And Support Inc,Industrials,25.98,29.4,5.9,-8.0,1195401,5.5,97,26.21,18.47,29.5,day low,earnings 2026-12-17 pre-market,"5.5× avg volume, closed at 97% of range"
+vb,DMRA,Damora Therapeutics Inc,Healthcare,33.96,6.3,2.01,4.2,2762793,5.0,91,34.25,31.23,8.8,day low,,"5.0× avg volume, closed at 91% of range"
+vb,KYTX,Kyverna Therapeutics Inc,Healthcare,6.28,26.6,1.32,3.6,4207820,4.5,97,6.33,5.1,19.3,day low,,"4.5× avg volume, closed at 97% of range"
+vb,TASK,TaskUs Inc,Technology,9.87,6.7,0.62,0.9,936588,4.3,91,9.95,9.17,7.7,day low,,"4.3× avg volume, closed at 91% of range"
+vb,GSBD,Goldman Sachs BDC Inc,Financial,7.17,1.8,0.13,-0.6,4632786,4.3,80,7.25,6.91,4.4,day low,,"4.3× avg volume, highest volume in a year, closed at 80% of range"
+vb,WOLF,Wolfspeed Inc,Technology,29.58,36.7,7.94,28.9,14458712,4.1,92,29.88,26.16,12.4,day low,,"4.1× avg volume, closed at 92% of range"
+vb,ARX,Accelerant Holdings,Financial,20.03,0.1,0.02,0.0,3657436,3.7,100,20.04,20.0,0.1,day low,,"3.7× avg volume, closed at 100% of range"
+vb,TTI,Tetra Technologies Inc,Energy,5.64,9.7,0.5,2.5,9345404,3.6,79,5.75,5.26,8.4,day low,,"3.6× avg volume, highest volume in a year, closed at 79% of range"
+vb,FENC,Fennec Pharmaceuticals Inc,Healthcare,17.72,4.1,0.7,0.8,1055986,3.6,89,17.82,16.96,4.8,day low,,"3.6× avg volume, closed at 89% of range"
+vb,FBYD,Falcon's Beyond Global Inc,Industrials,6.66,13.3,0.78,-2.4,730985,3.5,76,6.98,5.67,18.7,day low,,"3.5× avg volume, closed at 76% of range"
+vb,JILL,J.Jill Inc,Consumer Cyclical,11.95,15.9,1.64,1.8,879428,3.4,95,12.04,10.47,13.0,day low,,"3.4× avg volume, closed at 95% of range"
+vb,SPTX,Seaport Therapeutics Inc,Healthcare,22.37,14.2,2.78,1.0,886727,3.3,79,23.16,19.37,16.3,day low,,"3.3× avg volume, closed at 79% of range"
+vb,KODK,Eastman Kodak Co,Industrials,9.85,11.0,0.98,3.0,3635717,3.2,90,9.94,9.14,8.0,day low,,"3.2× avg volume, closed at 90% of range"
+vb,KMX,Carmax Inc,Consumer Cyclical,56.29,13.9,6.87,7.2,7540534,3.1,72,58.31,51.11,12.3,day low,earnings 2026-12-17 pre-market,"3.1× avg volume, closed at 72% of range"
+ant,RYTM,Rhythm Pharmaceuticals Inc,Healthcare,127.82,-0.1,-0.19,0.0,2059653,1.1,17,128.55,127.03,1.2,3-day low,,"NR7, inside day, 3-day range 1.2%, 3 closes > 20D MA, -0.9% from 52w high"
+ant,SMHI,SEACOR Marine Holdings Inc,Industrials,9.27,0.1,0.01,0.4,413926,1.3,25,9.38,9.21,1.8,3-day low,,"NR7, 3-day range 1.7%, 3 closes > 20D MA, -7.3% from 52w high"
+ant,ARGX,Argen X SE ADR,Healthcare,1141.08,0.7,8.09,0.5,413943,0.9,73,1147.3,1115.2,2.8,3-day low,,"NR7, inside day, 3-day range 2.9%, 3 closes > 20D MA, -6.1% from 52w high"
+ant,VRSN,Verisign Inc,Technology,323.93,-1.2,-3.8,-0.4,654717,0.6,22,329.27,320.0,2.8,3-day low,,"NR7, inside day, 3-day range 2.9%, 3 closes > 20D MA, -5.8% from 52w high"
+ant,BATRK,Atlanta Braves Holdings Inc,Communication Services,57.32,-0.5,-0.31,-0.7,490342,1.0,43,58.56,56.86,2.9,3-day low,,"NR4, inside day, 3-day range 3.0%, 3 closes > 20D MA, -3.0% from 52w high"
+ant,FWONK,Liberty Media Corp,Communication Services,109.47,-0.4,-0.45,0.1,1939566,0.7,51,111.2,107.88,3.0,3-day low,,"NR7, inside day, 3-day range 3.1%, 3 closes > 20D MA, -7.1% from 52w high"
+ant,SOLV,Solventum Corp,Healthcare,86.62,-0.3,-0.24,-0.5,1151231,1.0,60,88.18,85.54,3.0,3-day low,,"NR7, inside day, 3-day range 3.1%, 3 closes > 20D MA, -8.0% from 52w high"
+ant,EXPO,Exponent Inc,Industrials,93.0,0.8,0.7,-0.5,352559,0.7,87,93.96,91.01,3.1,3-day low,,"inside day, 3-day range 3.2%, 3 closes > 20D MA, -2.2% from 52w high"
+ant,TAC,Transalta Corp,Utilities,14.88,1.1,0.16,1.2,1250575,0.8,69,15.14,14.65,3.2,3-day low,,"NR4, inside day, 3-day range 3.3%, 3 closes > 20D MA, -5.0% from 52w high"
+ant,AMT,American Tower Corp,Real Estate,196.13,0.3,0.52,-1.1,2988521,1.0,95,196.85,189.93,3.5,3-day low,,"inside day, 3-day range 3.6%, 3 closes > 20D MA, -3.1% from 52w high"
+ant,ONC,BeOne Medicines Ltd ADR,Healthcare,444.58,0.2,1.02,0.7,253250,0.6,45,448.15,432.64,3.5,3-day low,,"NR7, inside day, 3-day range 3.6%, 3 closes > 20D MA, -2.9% from 52w high"
+ant,ZIM,Zim Integrated Shipping Services Ltd,Industrials,32.65,-0.4,-0.12,0.4,867448,0.6,16,32.92,31.71,3.7,3-day low,,"NR7, 3-day range 3.8%, 3 closes > 20D MA, -0.8% from 52w high"
+db,MPWR,Monolithic Power System Inc,Technology,1539.97,11.4,157.31,4.5,1235131,1.3,96,1544.31,1440.8,6.7,day low,,+$157.31 on 1.3× avg volume
+db,ASML,ASML Holding NV,Technology,1396.2,5.0,66.74,3.7,1841775,1.1,84,1400.03,1376.8,1.7,day low,,+$66.74 on 1.1× avg volume
+db,STX,Seagate Technology Holdings Plc,Technology,630.78,11.1,63.22,6.7,5540277,1.1,87,634.83,604.37,4.8,day low,,+$63.22 on 1.1× avg volume
+db,MU,Micron Technology Inc,Technology,859.81,7.2,58.02,1.8,48325541,1.4,93,863.68,811.67,6.0,day low,,+$58.02 on 1.4× avg volume
+db,PWR,Quanta Services Inc,Industrials,652.51,7.7,46.5,3.7,1706414,1.1,83,657.48,627.5,4.6,day low,,+$46.50 on 1.1× avg volume
+db,WDC,Western Digital Corp,Technology,380.03,9.3,32.23,5.4,9493560,1.2,80,383.56,366.27,4.5,day low,,+$32.23 on 1.2× avg volume
+db,FN,Fabrinet,Technology,393.01,8.8,31.63,4.3,1226304,1.1,77,398.34,375.61,5.7,day low,,+$31.63 on 1.1× avg volume
+db,ALAB,Astera Labs Inc,Technology,237.81,14.7,30.4,6.4,5806558,1.2,94,238.97,218.48,8.6,day low,,+$30.40 on 1.2× avg volume
+db,AVGO,Broadcom Inc,Technology,389.05,7.9,28.37,2.6,41039347,1.4,97,389.65,368.0,5.6,day low,,+$28.37 on 1.4× avg volume
+db,CAT,Caterpillar Inc,Industrials,569.64,4.6,25.01,2.6,3590720,1.0,98,569.85,558.0,2.1,day low,,+$25.01 on 1.0× avg volume
+db,TSM,Taiwan Semiconductor Manufacturing ADR,Technology,357.07,7.1,23.67,3.4,15712111,1.0,95,357.83,343.7,3.9,day low,,+$23.67 on 1.0× avg volume
+db,ADI,Analog Devices Inc,Technology,362.86,7.0,23.62,2.9,5181121,1.0,97,363.39,346.58,4.6,day low,,+$23.62 on 1.0× avg volume
+db,AXON,Axon Enterprise Inc,Industrials,414.61,6.0,23.33,-1.2,1735507,1.2,89,418.4,385.06,8.0,day low,,+$23.33 on 1.2× avg volume
+db,ARM,Arm Holdings Plc ADR,Technology,192.6,12.8,21.81,6.6,12668428,2.2,99,192.78,181.22,6.0,day low,,+$21.81 on 2.2× avg volume
+db,AMAT,Applied Materials Inc,Technology,326.57,7.1,21.67,5.0,8339619,1.0,90,327.52,317.82,3.0,day low,,+$21.67 on 1.0× avg volume
+db,SITM,SiTime Corp,Technology,176.8,13.9,21.56,5.7,2179475,1.1,85,179.11,164.02,8.4,day low,,+$21.56 on 1.1× avg volume
+db,JBL,Jabil Inc,Technology,308.0,7.2,20.58,1.2,3092683,2.4,85,311.42,288.02,7.5,day low,,+$20.58 on 2.4× avg volume
+db,NXPI,NXP Semiconductors NV,Technology,272.76,8.0,20.1,3.3,5186640,1.0,94,273.62,258.73,5.4,day low,,+$20.10 on 1.0× avg volume
+db,AGX,Argan Inc,Industrials,347.33,6.1,19.97,3.9,321016,1.1,76,349.98,339.0,3.1,day low,,+$19.97 on 1.1× avg volume
+db,ONTO,Onto Innovation Inc,Technology,194.26,10.6,18.6,5.2,1863663,1.8,87,195.71,184.52,5.7,day low,,+$18.60 on 1.8× avg volume
+db,CIEN,CIENA Corp,Technology,297.93,6.6,18.51,4.3,4139156,1.2,72,300.96,290.04,3.6,day low,,+$18.51 on 1.2× avg volume
+db,KRYS,Krystal Biotech Inc,Healthcare,357.25,5.3,17.95,1.1,294607,1.1,87,360.01,339.31,5.7,day low,,+$17.95 on 1.1× avg volume
+db,MRVL,Marvell Technology Inc,Technology,176.68,11.0,17.54,3.6,32305975,1.2,98,176.92,164.66,6.9,day low,,+$17.54 on 1.2× avg volume
+db,TER,Teradyne Inc,Technology,255.2,7.4,17.51,6.2,3777793,1.0,84,256.6,247.69,3.5,day low,,+$17.51 on 1.0× avg volume
+db,MSFT,Microsoft Corp,Technology,439.2,4.0,16.91,2.1,35083352,1.3,74,441.97,431.2,2.4,day low,,+$16.91 on 1.3× avg volume
+db,ETN,Eaton Corp Plc,Industrials,331.68,5.2,16.44,3.5,3493855,1.2,83,332.99,325.17,2.3,day low,,+$16.44 on 1.2× avg volume
+db,CEG,Constellation Energy Corp,Utilities,268.03,6.4,16.03,2.4,5062263,1.3,100,268.1,255.09,4.8,day low,,+$16.03 on 1.3× avg volume
+db,KEYS,Keysight Technologies Inc,Technology,330.58,5.0,15.76,3.2,1809429,1.2,77,332.78,323.23,2.9,day low,,+$15.76 on 1.2× avg volume
+db,ANET,Arista Networks Inc,Technology,219.67,7.6,15.56,3.4,8705845,1.1,98,219.94,208.7,5.1,day low,,+$15.56 on 1.1× avg volume
+db,MTZ,Mastec Inc,Industrials,186.99,9.1,15.52,5.0,2370137,1.4,97,187.2,180.0,3.8,day low,,+$15.52 on 1.4× avg volume
+db,DDOG,Datadog Inc,Technology,201.23,8.0,14.93,3.4,5444662,1.1,91,202.48,188.52,6.9,day low,,+$14.93 on 1.1× avg volume
+db,LRCX,Lam Research Corp,Technology,199.65,8.0,14.78,5.4,13676163,1.1,90,200.24,194.24,3.0,day low,,+$14.78 on 1.1× avg volume
+db,CRDO,Credo Technology Group Holding Ltd,Technology,107.14,15.7,14.51,5.4,12355761,1.4,94,107.78,97.17,9.8,day low,,+$14.51 on 1.4× avg volume
+db,NVDA,NVIDIA Corp,Technology,137.77,11.8,14.49,5.8,382040245,1.6,91,138.47,130.39,5.8,day low,,+$14.49 on 1.6× avg volume
+db,TPL,Texas Pacific Land Corp,Energy,274.58,5.4,14.1,2.0,787540,1.6,84,277.17,260.88,5.9,day low,,+$14.10 on 1.6× avg volume
+db,CBRS,Cerebras Systems Inc,Technology,141.5,10.9,13.89,0.9,15328541,1.3,96,142.1,127.07,10.6,day low,,+$13.89 on 1.3× avg volume
+db,PI,Impinj Inc,Technology,207.92,7.1,13.76,2.8,612612,1.5,80,210.35,198.48,5.6,day low,,+$13.76 on 1.5× avg volume
+db,TSEM,Tower Semiconductor Ltd,Technology,150.73,9.9,13.63,5.7,2964725,1.0,84,151.86,144.89,4.6,day low,,+$13.63 on 1.0× avg volume
+db,GOOG,Alphabet Inc,Communication Services,275.29,5.1,13.33,2.1,27327644,1.2,87,276.5,266.92,3.5,day low,,+$13.33 on 1.2× avg volume
+db,AEIS,Advanced Energy Industries Inc,Industrials,232.56,6.1,13.28,4.0,730075,1.1,71,234.49,227.87,2.8,day low,,+$13.28 on 1.1× avg volume
+db,NTAP,Netapp Inc,Technology,190.74,7.4,13.12,2.6,2738596,1.3,81,192.77,182.04,5.6,day low,,+$13.12 on 1.3× avg volume
+db,FRHC,Freedom Holding Corp,Financial,192.8,7.1,12.8,2.8,301202,1.6,71,198.35,179.52,9.5,day low,,+$12.80 on 1.6× avg volume
+db,ZBRA,Zebra Technologies Corp,Technology,323.18,4.0,12.53,1.5,567725,1.0,95,323.66,314.92,2.7,day low,,+$12.53 on 1.0× avg volume
+db,CPAY,Corpay Inc,Technology,462.51,2.8,12.49,-0.0,1203541,2.3,82,465.35,449.97,3.3,day low,,+$12.49 on 2.3× avg volume
+db,KNSL,Kinsale Capital Group Inc,Financial,403.56,3.1,12.22,-0.8,554919,2.3,94,404.65,386.0,4.6,day low,,+$12.22 on 2.3× avg volume
+db,GE,GE Aerospace,Industrials,331.85,3.6,11.65,0.5,6255576,1.3,94,332.61,320.97,3.5,day low,,+$11.65 on 1.3× avg volume
+db,LSCC,Lattice Semiconductor Corp,Technology,181.36,6.4,10.86,3.1,6087747,1.8,71,184.96,172.5,6.7,day low,,+$10.86 on 1.8× avg volume
+db,QCOM,Qualcomm Inc,Technology,168.01,6.9,10.8,3.1,13598354,1.1,93,168.49,161.25,4.3,day low,,+$10.80 on 1.1× avg volume
+db,SAIA,Saia Inc,Industrials,308.14,3.6,10.7,3.0,501290,1.4,77,310.99,298.47,4.0,day low,,+$10.70 on 1.4× avg volume
+db,AVAV,AeroVironment Inc,Industrials,133.92,8.5,10.46,0.6,1842057,1.2,92,134.89,123.58,8.4,day low,,+$10.46 on 1.2× avg volume
+db,BLK,Blackrock Inc,Financial,1093.04,1.0,10.44,0.6,785876,1.1,80,1096.01,1081.55,1.3,day low,,+$10.44 on 1.1× avg volume
+db,ENTG,Entegris Inc,Technology,161.46,6.8,10.21,5.3,3542939,1.1,87,162.1,157.08,3.1,day low,,+$10.21 on 1.1× avg volume
+db,NUE,Nucor Corp,Basic Materials,253.73,4.1,10.07,3.7,2093482,1.5,99,253.81,242.8,4.3,day low,,+$10.07 on 1.5× avg volume
+db,MTRN,Materion Corp,Basic Materials,207.34,5.0,9.94,3.3,343273,1.7,74,209.55,200.96,4.1,day low,,+$9.94 on 1.7× avg volume
+db,ELV,Elevance Health Inc,Healthcare,366.95,2.6,9.36,-0.2,2020107,1.3,87,368.74,355.4,3.6,day low,,+$9.36 on 1.3× avg volume
+db,AMZN,Amazon.com Inc,Consumer Cyclical,259.43,3.7,9.14,1.7,47356451,1.1,86,260.31,253.87,2.5,day low,,+$9.14 on 1.1× avg volume
+db,AMP,Ameriprise Financial Inc,Financial,464.43,2.0,9.1,0.8,582542,1.1,78,466.57,456.89,2.1,day low,,+$9.10 on 1.1× avg volume
+db,JPM,JPMorgan Chase & Co,Financial,300.9,3.0,8.89,1.0,9122970,1.2,91,301.56,293.9,2.5,day low,,+$8.89 on 1.2× avg volume
+db,PTGX,Protagonist Therapeutics Inc,Healthcare,152.92,6.0,8.63,0.7,937057,1.4,91,153.73,144.33,6.1,day low,,+$8.63 on 1.4× avg volume
+db,BRK-B,Berkshire Hathaway Inc,Financial,566.62,1.5,8.45,-0.3,5579386,1.2,95,567.22,555.01,2.2,day low,,+$8.45 on 1.2× avg volume
+db,JBHT,J.B. Hunt Transport Services Inc,Industrials,219.34,4.0,8.44,0.6,987747,1.1,94,219.8,212.25,3.4,day low,,+$8.44 on 1.1× avg volume
+db,LAD,Lithia Motors Inc,Consumer Cyclical,284.9,3.0,8.2,-0.5,299957,1.0,66,289.69,275.42,4.9,day low,,+$8.20 on 1.0× avg volume
